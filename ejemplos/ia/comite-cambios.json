@@ -1,0 +1,71 @@
+{
+  "titulo": "Comité de cambios - Tienda Online Demo",
+  "fecha": "2026-11-03",
+  "asistentes": [
+    "Paula Reyes",
+    "Tomás Ibarra",
+    "Carla Núñez",
+    "Javier Ortega"
+  ],
+  "temas": [
+    "Revisión de cambios propuestos para el próximo release",
+    "Riesgo en el cambio del medio de pago por credenciales de prueba del proveedor",
+    "Aprobación del cambio del buscador para el release del 15/11",
+    "Plan de rollback",
+    "Pruebas de regresión"
+  ],
+  "decisiones": [
+    {
+      "texto": "Se aprueba el cambio del buscador para el release del 15/11.",
+      "hablante": "Paula Reyes",
+      "hora": "15:04"
+    }
+  ],
+  "compromisos": [
+    {
+      "tarea": "Levantar el ticket con el proveedor y avisarles",
+      "responsable": "Carla Núñez",
+      "fecha": "2026-11-06",
+      "hablante": "Carla Núñez",
+      "hora": "15:03",
+      "id": 1
+    },
+    {
+      "tarea": "Preparar el plan de rollback",
+      "responsable": "Javier Ortega",
+      "fecha": "2026-11-05",
+      "hablante": "Javier Ortega",
+      "hora": "15:05",
+      "id": 2
+    },
+    {
+      "tarea": "Realizar las pruebas de regresión",
+      "responsable": "Javier Ortega",
+      "fecha": "2026-11-30",
+      "hablante": "Tomás Ibarra",
+      "hora": "15:07",
+      "id": 3
+    }
+  ],
+  "riesgos": [
+    {
+      "texto": "El cambio del medio de pago tiene un riesgo: el proveedor no ha entregado las credenciales de prueba.",
+      "hablante": "Tomás Ibarra",
+      "hora": "15:02"
+    }
+  ],
+  "sinResponsable": [],
+  "motor": {
+    "motor": "ia",
+    "modelo": "claude-sonnet-5-5",
+    "modelo_respuesta": "claude-sonnet-5-5",
+    "version_prompt": "v1",
+    "prompt_sha256": "4ba7266bfb36",
+    "tokens_entrada": 3000,
+    "tokens_salida": 1121,
+    "duracion_ms": 7152,
+    "costo_usd": 0.012563,
+    "respaldo": false,
+    "intentos": 1
+  }
+}

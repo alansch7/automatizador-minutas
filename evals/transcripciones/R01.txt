@@ -1,0 +1,18 @@
+Reunión: Kickoff - Proyecto Orión (migración de correo)
+Fecha: 2026-11-02
+
+[10:00] Daniela Fuentes: Hola a todos, gracias por venir. La idea hoy es alinear el alcance de la migración de correo y dejar claros los primeros pasos.
+[10:02] Tomás Riquelme: Desde infraestructura ya tenemos el inventario preliminar: son unas 850 casillas y 40 buzones compartidos.
+[10:03] Daniela Fuentes: Tomás, ¿puedes cerrar el inventario definitivo con las casillas inactivas marcadas para el viernes?
+[10:03] Tomás Riquelme: Sí, para el viernes lo tengo.
+[10:05] Camila Rojas: Antes de mover nada necesito revisar la política de retención. Yo me encargo de enviar la propuesta de retención el miércoles.
+[10:06] Daniela Fuentes: Bien. Josefina, ¿cómo vamos con comunicaciones?
+[10:07] Josefina Lagos: Tengo un borrador del primer aviso a usuarios. Lo dejo listo para revisión mañana.
+[10:08] Benjamín Ortiz: Desde soporte nos preocupa la mesa de ayuda el día del corte; si no reforzamos turnos vamos a colapsar.
+[10:09] Daniela Fuentes: Anotado como riesgo. Benjamín, arma una propuesta de turnos de soporte para el fin de semana del corte, ¿te parece para el próximo lunes?
+[10:09] Benjamín Ortiz: Dale, el lunes la presento.
+[10:11] Tomás Riquelme: Una consulta, ¿ya tenemos fecha de corte?
+[10:12] Daniela Fuentes: Todavía no. Acordamos que la fecha se define en el comité del 16 de noviembre.
+[10:13] Camila Rojas: Ojo que también hay que revisar las licencias de los buzones compartidos.
+[10:14] Daniela Fuentes: Cierto. Eso queda pendiente por ahora, lo vemos en la próxima.
+[10:15] Daniela Fuentes: Yo envío la minuta hoy en la tarde. Gracias a todos.

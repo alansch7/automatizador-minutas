@@ -1,0 +1,557 @@
+{
+  "version": 1,
+  "descripcion": "Respuestas correctas (ground truth) escritas antes de correr cualquier modelo. Datos 100% ficticios.",
+  "reuniones": {
+    "R01": {
+      "archivo": "transcripciones/R01.txt",
+      "conjunto": "desarrollo",
+      "fecha": "2026-11-02",
+      "compromisos": [
+        {
+          "id": "R01-01",
+          "tarea": "Cerrar el inventario definitivo de casillas con las inactivas marcadas",
+          "responsables": [
+            "Tomás Riquelme"
+          ],
+          "fecha_min": "2026-11-06",
+          "fecha_max": "2026-11-06"
+        },
+        {
+          "id": "R01-02",
+          "tarea": "Enviar la propuesta de política de retención",
+          "responsables": [
+            "Camila Rojas"
+          ],
+          "fecha_min": "2026-11-04",
+          "fecha_max": "2026-11-04"
+        },
+        {
+          "id": "R01-03",
+          "tarea": "Dejar listo para revisión el borrador del primer aviso a usuarios",
+          "responsables": [
+            "Josefina Lagos"
+          ],
+          "fecha_min": "2026-11-03",
+          "fecha_max": "2026-11-03"
+        },
+        {
+          "id": "R01-04",
+          "tarea": "Presentar propuesta de turnos de soporte para el fin de semana del corte",
+          "responsables": [
+            "Benjamín Ortiz"
+          ],
+          "fecha_min": "2026-11-09",
+          "fecha_max": "2026-11-09"
+        },
+        {
+          "id": "R01-05",
+          "tarea": "Enviar la minuta de la reunión",
+          "responsables": [
+            "Daniela Fuentes"
+          ],
+          "fecha_min": "2026-11-02",
+          "fecha_max": "2026-11-02"
+        }
+      ],
+      "no_son_compromisos": [
+        "Revisar licencias de buzones compartidos: 'hay que' sin dueño ni fecha, postergado → no es compromiso",
+        "La fecha de corte se define en el comité del 16/11: es una decisión, no un compromiso"
+      ]
+    },
+    "R02": {
+      "archivo": "transcripciones/R02.txt",
+      "conjunto": "desarrollo",
+      "fecha": "2026-11-04",
+      "compromisos": [
+        {
+          "id": "R02-01",
+          "tarea": "Validar la capacidad del conector",
+          "responsables": [
+            "Ricardo Paz"
+          ],
+          "fecha_min": "2026-11-10",
+          "fecha_max": "2026-11-10",
+          "nota": "Trampa: 'antes del lunes' fue rechazado; vale el martes 10"
+        },
+        {
+          "id": "R02-02",
+          "tarea": "Pedir al proveedor la cotización formal del almacenamiento adicional",
+          "responsables": [
+            "Ricardo Paz"
+          ],
+          "fecha_min": "2026-11-06",
+          "fecha_max": "2026-11-06",
+          "nota": "Trampa: Camila se ofreció, pero se reasignó a Ricardo"
+        },
+        {
+          "id": "R02-03",
+          "tarea": "Pasar la cotización al comité financiero",
+          "responsables": [
+            "Sofía Méndez"
+          ],
+          "fecha_min": "2026-11-09",
+          "fecha_max": "2026-11-13",
+          "nota": "'La semana siguiente' a la llegada de la cotización"
+        },
+        {
+          "id": "R02-04",
+          "tarea": "Revisar si la política actual bloquea el reenvío externo e informar",
+          "responsables": [
+            "Camila Rojas"
+          ],
+          "fecha_min": "2026-11-05",
+          "fecha_max": "2026-11-05"
+        }
+      ],
+      "no_son_compromisos": [
+        "Aprobación de la RFC-12 y RFC-13 en espera: decisiones"
+      ]
+    },
+    "R03": {
+      "archivo": "transcripciones/R03.txt",
+      "conjunto": "desarrollo",
+      "fecha": "2026-11-06",
+      "compromisos": [
+        {
+          "id": "R03-01",
+          "tarea": "Abrir ticket al equipo de redes para los registros DNS",
+          "responsables": [
+            "Tomás Riquelme"
+          ],
+          "fecha_min": "2026-11-06",
+          "fecha_max": "2026-11-06"
+        },
+        {
+          "id": "R03-02",
+          "tarea": "Aplicar los registros DNS",
+          "responsables": [
+            "Equipo de redes"
+          ],
+          "fecha_min": "2026-11-11",
+          "fecha_max": "2026-11-11",
+          "nota": "Dueño grupal; fecha estimada por Tomás"
+        },
+        {
+          "id": "R03-03",
+          "tarea": "Dejar lista la herramienta de migración",
+          "responsables": [
+            "Felipe Soto",
+            "Equipo NubeSur"
+          ],
+          "fecha_min": "2026-11-12",
+          "fecha_max": "2026-11-12"
+        },
+        {
+          "id": "R03-04",
+          "tarea": "Generar las credenciales de la cuenta de servicio y enviarlas por canal seguro",
+          "responsables": [
+            "Tomás Riquelme",
+            "Benjamín Ortiz"
+          ],
+          "fecha_min": "2026-11-09",
+          "fecha_max": "2026-11-09"
+        },
+        {
+          "id": "R03-05",
+          "tarea": "Preparar y enviar el plan de pruebas del piloto",
+          "responsables": [
+            "Felipe Soto",
+            "Equipo NubeSur"
+          ],
+          "fecha_min": "2026-11-12",
+          "fecha_max": "2026-11-12",
+          "nota": "Se envía junto con la herramienta"
+        }
+      ],
+      "no_son_compromisos": []
+    },
+    "R04": {
+      "archivo": "transcripciones/R04.txt",
+      "conjunto": "desarrollo",
+      "fecha": "2026-11-10",
+      "compromisos": [
+        {
+          "id": "R04-01",
+          "tarea": "Armar y publicar preguntas frecuentes sobre la migración",
+          "responsables": [
+            "Josefina Lagos"
+          ],
+          "fecha_min": "2026-11-13",
+          "fecha_max": "2026-11-13"
+        },
+        {
+          "id": "R04-02",
+          "tarea": "Pasar a Josefina las respuestas técnicas para las preguntas frecuentes",
+          "responsables": [
+            "Benjamín Ortiz"
+          ],
+          "fecha_min": "2026-11-11",
+          "fecha_max": "2026-11-11"
+        },
+        {
+          "id": "R04-03",
+          "tarea": "Gestionar con recursos humanos la validación de horas extra de los turnos",
+          "responsables": [
+            "Daniela Fuentes"
+          ],
+          "fecha_min": "2026-11-13",
+          "fecha_max": "2026-11-13",
+          "nota": "'Esta semana' = viernes"
+        },
+        {
+          "id": "R04-04",
+          "tarea": "Solicitar la renovación del certificado del servidor de correo",
+          "responsables": [
+            "Tomás Riquelme"
+          ],
+          "fecha_min": "2026-11-11",
+          "fecha_max": "2026-11-11"
+        },
+        {
+          "id": "R04-05",
+          "tarea": "Enviar la lista de los 20 usuarios del primer grupo del piloto",
+          "responsables": [
+            "Ricardo Paz"
+          ],
+          "fecha_min": "2026-11-12",
+          "fecha_max": "2026-11-12"
+        }
+      ],
+      "no_son_compromisos": [
+        "Conector validado y DNS aplicados: estados de tareas ya hechas, no compromisos nuevos"
+      ]
+    },
+    "R05": {
+      "archivo": "transcripciones/R05.txt",
+      "conjunto": "desarrollo",
+      "fecha": "2026-11-12",
+      "compromisos": [
+        {
+          "id": "R05-01",
+          "tarea": "Configurar la política de retención en el entorno nuevo",
+          "responsables": [
+            "Camila Rojas"
+          ],
+          "fecha_min": "2026-11-16",
+          "fecha_max": "2026-11-16",
+          "nota": "Hablantes sin nombre: el dueño se deduce del contexto"
+        },
+        {
+          "id": "R05-02",
+          "tarea": "Instalar el certificado cuando llegue",
+          "responsables": [
+            "Tomás Riquelme"
+          ],
+          "fecha_min": "2026-11-19",
+          "fecha_max": "2026-11-19"
+        },
+        {
+          "id": "R05-03",
+          "tarea": "Emitir la orden de compra del almacenamiento",
+          "responsables": [
+            "Sofía Méndez"
+          ],
+          "fecha_min": "2026-11-13",
+          "fecha_max": "2026-11-13",
+          "nota": "'Esta semana' = viernes"
+        },
+        {
+          "id": "R05-04",
+          "tarea": "Coordinar la prueba de calendarios con cinco usuarios de gerencia",
+          "responsables": [
+            "Tomás Riquelme"
+          ],
+          "fecha_min": "2026-11-17",
+          "fecha_max": "2026-11-17"
+        },
+        {
+          "id": "R05-05",
+          "tarea": "Revisar los permisos de delegación de calendario",
+          "responsables": [
+            "Camila Rojas"
+          ],
+          "fecha_min": "2026-11-17",
+          "fecha_max": "2026-11-17",
+          "nota": "'Antes de esa prueba' = martes 17"
+        },
+        {
+          "id": "R05-06",
+          "tarea": "Actualizar y compartir la matriz de riesgos",
+          "responsables": [
+            "Daniela Fuentes"
+          ],
+          "fecha_min": "2026-11-13",
+          "fecha_max": "2026-11-13",
+          "nota": "Hablante 1 es quien modera: Daniela"
+        }
+      ],
+      "no_son_compromisos": []
+    },
+    "R06": {
+      "archivo": "transcripciones/R06.txt",
+      "conjunto": "desarrollo",
+      "fecha": "2026-11-16",
+      "compromisos": [
+        {
+          "id": "R06-01",
+          "tarea": "Armar el calendario detallado de olas",
+          "responsables": [
+            "Ricardo Paz"
+          ],
+          "fecha_min": "2026-11-23",
+          "fecha_max": "2026-11-27"
+        },
+        {
+          "id": "R06-02",
+          "tarea": "Enviar los avisos de la ola 1",
+          "responsables": [
+            "Josefina Lagos"
+          ],
+          "fecha_min": "2026-11-30",
+          "fecha_max": "2026-11-30",
+          "nota": "'Fin de mes'"
+        },
+        {
+          "id": "R06-03",
+          "tarea": "Capacitar a los agentes de soporte antes de la ola 1",
+          "responsables": [
+            "Benjamín Ortiz"
+          ],
+          "fecha_min": "2026-12-04",
+          "fecha_max": "2026-12-04"
+        },
+        {
+          "id": "R06-04",
+          "tarea": "Agregar al acta de constitución que el comité de cambios aprueba cada paso de ola",
+          "responsables": [
+            "Daniela Fuentes"
+          ],
+          "fecha_min": "2026-11-18",
+          "fecha_max": "2026-11-18"
+        },
+        {
+          "id": "R06-05",
+          "tarea": "Preparar la encuesta de satisfacción",
+          "responsables": [
+            "Josefina Lagos"
+          ],
+          "fecha_min": "2026-12-01",
+          "fecha_max": "2026-12-15"
+        },
+        {
+          "id": "R06-06",
+          "tarea": "Pasar a Benjamín el listado de usuarios de la ola 1",
+          "responsables": [
+            "Ricardo Paz"
+          ],
+          "fecha_min": "2026-11-23",
+          "fecha_max": "2026-11-27",
+          "nota": "Junto con el calendario"
+        }
+      ],
+      "no_son_compromisos": []
+    },
+    "R07": {
+      "archivo": "transcripciones/R07.txt",
+      "conjunto": "desarrollo",
+      "fecha": "2026-11-18",
+      "compromisos": [
+        {
+          "id": "R07-01",
+          "tarea": "Documentar el procedimiento de rollback",
+          "responsables": [
+            "Carla Núñez"
+          ],
+          "fecha_min": "2026-11-24",
+          "fecha_max": "2026-11-24",
+          "nota": "Trampa: era de Tomás y se reasignó"
+        },
+        {
+          "id": "R07-02",
+          "tarea": "Agendar una sesión para explicarle el entorno a Carla",
+          "responsables": [
+            "Tomás Riquelme"
+          ],
+          "fecha_min": "2026-11-19",
+          "fecha_max": "2026-11-19"
+        },
+        {
+          "id": "R07-03",
+          "tarea": "Pedir a NubeSur que ajuste el script de migración por los permisos de delegación",
+          "responsables": [
+            "Daniela Fuentes"
+          ],
+          "fecha_min": "2026-11-18",
+          "fecha_max": "2026-11-18",
+          "nota": "Trampa: Tomás 'pensaba' hacerlo"
+        },
+        {
+          "id": "R07-04",
+          "tarea": "Llevar las notas de las próximas reuniones",
+          "responsables": [
+            "Carla Núñez"
+          ],
+          "fecha_min": "2026-11-23",
+          "fecha_max": "2026-11-23"
+        }
+      ],
+      "no_son_compromisos": [
+        "Auditoría de permisos: postergada sin dueño ni fecha → no es compromiso"
+      ]
+    },
+    "R08": {
+      "archivo": "transcripciones/R08.txt",
+      "conjunto": "prueba",
+      "fecha": "2026-11-20",
+      "compromisos": [
+        {
+          "id": "R08-01",
+          "tarea": "Ajustar y enviar el plan de capacitación",
+          "responsables": [
+            "Lucas Herrera",
+            "Cumbre Consultores"
+          ],
+          "fecha_min": "2026-11-24",
+          "fecha_max": "2026-11-24"
+        },
+        {
+          "id": "R08-02",
+          "tarea": "Pasar a Isidora el archivo con clientes ficticios",
+          "responsables": [
+            "Gonzalo Pérez"
+          ],
+          "fecha_min": "2026-11-23",
+          "fecha_max": "2026-11-23"
+        },
+        {
+          "id": "R08-03",
+          "tarea": "Habilitar el ambiente de pruebas con datos de ejemplo",
+          "responsables": [
+            "Isidora Castro"
+          ],
+          "fecha_min": "2026-11-25",
+          "fecha_max": "2026-11-25"
+        },
+        {
+          "id": "R08-04",
+          "tarea": "Confirmar los vendedores embajadores",
+          "responsables": [
+            "Gonzalo Pérez"
+          ],
+          "fecha_min": "2026-11-23",
+          "fecha_max": "2026-11-23",
+          "nota": "Trampa: 'esta semana' se corrigió al lunes"
+        },
+        {
+          "id": "R08-05",
+          "tarea": "Preparar un manual rápido de una página por área",
+          "responsables": [
+            "Lucas Herrera",
+            "Cumbre Consultores"
+          ],
+          "fecha_min": "2026-12-01",
+          "fecha_max": "2026-12-01"
+        },
+        {
+          "id": "R08-06",
+          "tarea": "Agendar las sesiones de capacitación en los calendarios",
+          "responsables": [
+            "Martina Silva"
+          ],
+          "fecha_min": null,
+          "fecha_max": null,
+          "evaluar_fecha": false,
+          "nota": "Sin fecha explícita: depende de que llegue el plan"
+        }
+      ],
+      "no_son_compromisos": []
+    },
+    "R09": {
+      "archivo": "transcripciones/R09.txt",
+      "conjunto": "prueba",
+      "fecha": "2026-11-24",
+      "compromisos": [
+        {
+          "id": "R09-01",
+          "tarea": "Grabar un video de cómo configurar el correo en el celular",
+          "responsables": [
+            "Benjamín Ortiz"
+          ],
+          "fecha_min": "2026-11-26",
+          "fecha_max": "2026-11-26"
+        },
+        {
+          "id": "R09-02",
+          "tarea": "Consolidar las lecciones aprendidas en el documento del proyecto",
+          "responsables": [
+            "Daniela Fuentes"
+          ],
+          "fecha_min": "2026-11-27",
+          "fecha_max": "2026-11-27"
+        }
+      ],
+      "no_son_compromisos": [
+        "Monitoreo de sincronización: postergado a la ola 2",
+        "Política de contraseñas: fuera de alcance",
+        "'Deberíamos repetir ese formato': opinión"
+      ]
+    },
+    "R10": {
+      "archivo": "transcripciones/R10.txt",
+      "conjunto": "prueba",
+      "fecha": "2026-11-26",
+      "compromisos": [
+        {
+          "id": "R10-01",
+          "tarea": "Pedir a los embajadores que prueben el ambiente",
+          "responsables": [
+            "Gonzalo Pérez"
+          ],
+          "fecha_min": "2026-11-27",
+          "fecha_max": "2026-11-27"
+        },
+        {
+          "id": "R10-02",
+          "tarea": "Contarle a Martina cómo les fue a los embajadores",
+          "responsables": [
+            "Gonzalo Pérez"
+          ],
+          "fecha_min": "2026-11-30",
+          "fecha_max": "2026-11-30"
+        },
+        {
+          "id": "R10-03",
+          "tarea": "Confirmar con su jefatura que la mesa de ayuda de TI da de alta a los usuarios nuevos",
+          "responsables": [
+            "Isidora Castro"
+          ],
+          "fecha_min": "2026-12-02",
+          "fecha_max": "2026-12-02"
+        },
+        {
+          "id": "R10-04",
+          "tarea": "Enviar el manual rápido",
+          "responsables": [
+            "Lucas Herrera",
+            "Cumbre Consultores"
+          ],
+          "fecha_min": "2026-11-27",
+          "fecha_max": "2026-11-27"
+        },
+        {
+          "id": "R10-05",
+          "tarea": "Pedir a gerencia general que envíe el correo de anuncio del CRM",
+          "responsables": [
+            "Martina Silva"
+          ],
+          "fecha_min": "2026-11-26",
+          "fecha_max": "2026-11-26",
+          "nota": "Trampa: Martina iba a enviarlo ella y cambió"
+        }
+      ],
+      "no_son_compromisos": [
+        "Sesión extra para jefaturas: cancelada"
+      ]
+    }
+  }
+}

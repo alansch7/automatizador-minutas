@@ -1,0 +1,279 @@
+{
+  "version": "v1",
+  "motor": "ia",
+  "modelo": "claude-sonnet-5-5",
+  "conjunto": "prueba",
+  "prompt_sha256": "4ba7266bfb36",
+  "esfuerzo": "medium",
+  "ejecutado": "2026-12-14T13:41:14.959Z",
+  "reuniones": [
+    {
+      "id": "R08",
+      "acta": {
+        "titulo": "Plan de capacitación - Proyecto Faro (implementación de CRM)",
+        "fecha": "2026-11-20",
+        "asistentes": [
+          "Martina Silva",
+          "Lucas Herrera",
+          "Gonzalo Pérez",
+          "Isidora Castro"
+        ],
+        "temas": [
+          "Plan de capacitación del CRM",
+          "Duración y número de sesiones por área",
+          "Ambiente de pruebas con datos de ejemplo",
+          "Embajadores de ventas para la adopción del CRM",
+          "Manual rápido por área",
+          "Agendamiento de las sesiones"
+        ],
+        "decisiones": [
+          {
+            "texto": "Dos sesiones de dos horas para ventas y tres sesiones de dos horas para el resto de las áreas.",
+            "hablante": "Martina Silva",
+            "hora": "10:03"
+          }
+        ],
+        "compromisos": [
+          {
+            "tarea": "Ajustar el plan de capacitación con las sesiones acordadas y enviarlo",
+            "responsable": "Lucas Herrera",
+            "fecha": "2026-11-24",
+            "hablante": "Lucas Herrera",
+            "hora": "10:04",
+            "id": 1
+          },
+          {
+            "tarea": "Pasar a Isidora Castro un archivo con clientes ficticios",
+            "responsable": "Gonzalo Pérez",
+            "fecha": "2026-11-23",
+            "hablante": "Gonzalo Pérez",
+            "hora": "10:06",
+            "id": 2
+          },
+          {
+            "tarea": "Habilitar el ambiente de pruebas con datos de ejemplo",
+            "responsable": "Isidora Castro",
+            "fecha": "2026-11-25",
+            "hablante": "Isidora Castro",
+            "hora": "10:07",
+            "id": 3
+          },
+          {
+            "tarea": "Identificar y confirmar dos o tres vendedores que sirvan de embajadores",
+            "responsable": "Gonzalo Pérez",
+            "fecha": "2026-11-23",
+            "hablante": "Gonzalo Pérez",
+            "hora": "10:11",
+            "id": 4
+          },
+          {
+            "tarea": "Preparar un manual rápido de una página por área antes de la primera sesión",
+            "responsable": "Lucas Herrera",
+            "fecha": "2026-12-01",
+            "hablante": "Lucas Herrera",
+            "hora": "10:13",
+            "id": 5
+          },
+          {
+            "tarea": "Agendar las sesiones en los calendarios una vez que llegue el plan",
+            "responsable": "Martina Silva",
+            "fecha": null,
+            "hablante": "Martina Silva",
+            "hora": "10:14",
+            "id": 6
+          }
+        ],
+        "riesgos": [
+          {
+            "texto": "Los vendedores podrían no usar el CRM si no ven beneficios rápido.",
+            "hablante": "Gonzalo Pérez",
+            "hora": "10:09"
+          },
+          {
+            "texto": "Ventas tiene disponibilidad limitada (máximo cuatro horas) para la capacitación.",
+            "hablante": "Gonzalo Pérez",
+            "hora": "10:02"
+          }
+        ],
+        "sinResponsable": []
+      },
+      "tokens_entrada": 3428,
+      "tokens_salida": 991,
+      "duracion_ms": 6056,
+      "costo_usd": 0.017989,
+      "modelo_respuesta": "claude-sonnet-5-5",
+      "respaldo": false
+    },
+    {
+      "id": "R09",
+      "acta": {
+        "titulo": "Retrospectiva del piloto - Proyecto Orión",
+        "fecha": "2026-11-24",
+        "asistentes": [
+          "Daniela Fuentes",
+          "Benjamín Ortiz",
+          "Josefina Lagos",
+          "Ricardo Paz",
+          "Camila Rojas",
+          "Tomás Riquelme"
+        ],
+        "temas": [
+          "Retrospectiva del piloto del Proyecto Orión",
+          "Qué funcionó bien: mesa de ayuda, aviso anticipado y conector",
+          "Problemas: permisos de delegación y lentitud inicial",
+          "Monitoreo de la sincronización para la ola 2",
+          "Video de configuración del correo en el celular",
+          "Lecciones aprendidas",
+          "Política de contraseñas fuera de alcance"
+        ],
+        "decisiones": [
+          {
+            "texto": "Evaluar el monitoreo de la sincronización durante el corte para la ola 2, ya que no se alcanza para la ola 1",
+            "hablante": "Daniela Fuentes",
+            "hora": "17:07"
+          },
+          {
+            "texto": "Dejar la lentitud del primer día como lección aprendida",
+            "hablante": "Daniela Fuentes",
+            "hora": "17:12"
+          },
+          {
+            "texto": "La revisión de la política de contraseñas queda fuera del alcance del proyecto",
+            "hablante": "Daniela Fuentes",
+            "hora": "17:13"
+          }
+        ],
+        "compromisos": [
+          {
+            "tarea": "Grabar el video corto de cómo configurar el correo en el celular",
+            "responsable": "Benjamín Ortiz",
+            "fecha": "2026-11-26",
+            "hablante": "Benjamín Ortiz",
+            "hora": "17:09",
+            "id": 1
+          },
+          {
+            "tarea": "Consolidar las lecciones aprendidas en el documento del proyecto",
+            "responsable": "Daniela Fuentes",
+            "fecha": "2026-11-27",
+            "hablante": "Daniela Fuentes",
+            "hora": "17:12",
+            "id": 2
+          }
+        ],
+        "riesgos": [
+          {
+            "texto": "Problema con los permisos de delegación durante el piloto",
+            "hablante": "Camila Rojas",
+            "hora": "17:05"
+          },
+          {
+            "texto": "Lentitud del conector el primer día en la mañana, atribuida a la sincronización inicial",
+            "hablante": "Ricardo Paz",
+            "hora": "17:03"
+          },
+          {
+            "texto": "Falta de monitoreo de la sincronización durante el corte",
+            "hablante": "Tomás Riquelme",
+            "hora": "17:06"
+          }
+        ],
+        "sinResponsable": []
+      },
+      "tokens_entrada": 3341,
+      "tokens_salida": 882,
+      "duracion_ms": 5448,
+      "costo_usd": 0.010855,
+      "modelo_respuesta": "claude-sonnet-5-5",
+      "respaldo": false
+    },
+    {
+      "id": "R10",
+      "acta": {
+        "titulo": "Seguimiento - Proyecto Faro (implementación de CRM)",
+        "fecha": "2026-11-26",
+        "asistentes": [
+          "Martina Silva",
+          "Lucas Herrera",
+          "Isidora Castro",
+          "Gonzalo Pérez"
+        ],
+        "temas": [
+          "Plan de capacitación",
+          "Ambiente de pruebas",
+          "Embajadores del CRM",
+          "Sesión extra para jefaturas",
+          "Alta de usuarios nuevos después del lanzamiento",
+          "Manual rápido",
+          "Correo de anuncio del CRM a toda la empresa"
+        ],
+        "decisiones": [
+          {
+            "texto": "Cancelar la sesión extra de capacitación para jefaturas; las jefaturas asisten con su área.",
+            "hablante": "Martina Silva",
+            "hora": "09:07"
+          },
+          {
+            "texto": "El correo de anuncio del CRM a toda la empresa lo enviará la gerencia general.",
+            "hablante": "Martina Silva",
+            "hora": "09:12"
+          },
+          {
+            "texto": "La mesa de ayuda de TI debería dar de alta a los usuarios nuevos después del lanzamiento (pendiente de confirmación).",
+            "hablante": "Martina Silva",
+            "hora": "09:09"
+          }
+        ],
+        "compromisos": [
+          {
+            "tarea": "Pedir a los embajadores que prueben el ambiente de pruebas y informar a Martina Silva cómo les fue",
+            "responsable": "Gonzalo Pérez",
+            "fecha": "2026-11-30",
+            "hablante": "Gonzalo Pérez",
+            "hora": "09:04",
+            "id": 1
+          },
+          {
+            "tarea": "Confirmar con su jefatura que la mesa de ayuda de TI dé de alta a los usuarios nuevos",
+            "responsable": "Isidora Castro",
+            "fecha": "2026-12-02",
+            "hablante": "Isidora Castro",
+            "hora": "09:09",
+            "id": 2
+          },
+          {
+            "tarea": "Enviar el manual rápido",
+            "responsable": "Lucas Herrera",
+            "fecha": "2026-11-27",
+            "hablante": "Lucas Herrera",
+            "hora": "09:11",
+            "id": 3
+          },
+          {
+            "tarea": "Pedir a gerencia general que envíe el correo de anuncio del CRM a toda la empresa",
+            "responsable": "Martina Silva",
+            "fecha": "2026-11-26",
+            "hablante": "Martina Silva",
+            "hora": "09:13",
+            "id": 4
+          }
+        ],
+        "riesgos": [],
+        "sinResponsable": []
+      },
+      "tokens_entrada": 3337,
+      "tokens_salida": 857,
+      "duracion_ms": 5091,
+      "costo_usd": 0.010597,
+      "modelo_respuesta": "claude-sonnet-5-5",
+      "respaldo": false
+    }
+  ],
+  "totales": {
+    "reuniones": 3,
+    "errores": 0,
+    "tokens_entrada": 10106,
+    "tokens_salida": 2730,
+    "costo_usd": 0.039441
+  }
+}

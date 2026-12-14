@@ -1,0 +1,217 @@
+{
+  "modelo_juez": "claude-haiku-5-5",
+  "reuniones": {
+    "R01": {
+      "extraidos": [
+        "Cerrar el inventario definitivo con las casillas inactivas marcadas",
+        "Enviar la propuesta de retención",
+        "Dejar listo para revisión el borrador del primer aviso a usuarios",
+        "Presentar una propuesta de turnos de soporte para el fin de semana del corte",
+        "Enviar la minuta de la reunión"
+      ],
+      "mapa": {
+        "c1": {
+          "ref": "R01-01",
+          "motivo": "Misma acción: cerrar el inventario definitivo con casillas inactivas marcadas."
+        },
+        "c2": {
+          "ref": "R01-02",
+          "motivo": "Misma acción: enviar la propuesta de política de retención (c2 la nombra solo 'retención', equivalente)."
+        },
+        "c3": {
+          "ref": "R01-03",
+          "motivo": "Misma acción: dejar listo para revisión el borrador del primer aviso a usuarios."
+        },
+        "c4": {
+          "ref": "R01-04",
+          "motivo": "Misma acción: presentar la propuesta de turnos de soporte para el fin de semana del corte."
+        },
+        "c5": {
+          "ref": "R01-05",
+          "motivo": "Misma acción: enviar la minuta de la reunión."
+        }
+      }
+    },
+    "R02": {
+      "extraidos": [
+        "Validar la capacidad del conector",
+        "Obtener la cotización formal del almacenamiento adicional con el proveedor",
+        "Pasar la cotización al comité financiero de la semana siguiente a su llegada",
+        "Revisar si la política actual bloquea el reenvío externo de correos e informar"
+      ],
+      "mapa": {
+        "c1": {
+          "ref": "R02-01",
+          "motivo": "Misma acción: validar la capacidad del conector."
+        },
+        "c2": {
+          "ref": "R02-02",
+          "motivo": "Obtener la cotización formal del almacenamiento adicional con el proveedor equivale a pedir al proveedor la cotización formal."
+        },
+        "c3": {
+          "ref": "R02-03",
+          "motivo": "Misma acción: pasar la cotización al comité financiero; la fecha (semana siguiente) se evalúa aparte."
+        },
+        "c4": {
+          "ref": "R02-04",
+          "motivo": "Misma acción: revisar si la política bloquea el reenvío externo e informar."
+        }
+      }
+    },
+    "R03": {
+      "extraidos": [
+        "Abrir el ticket al equipo de redes para los registros DNS",
+        "Dejar lista la herramienta de migración",
+        "Generar las credenciales de la cuenta de servicio",
+        "Preparar y enviar el plan de pruebas del piloto junto con la herramienta de migración"
+      ],
+      "mapa": {
+        "c1": {
+          "ref": "R03-01",
+          "motivo": "Misma acción: abrir ticket al equipo de redes para los registros DNS."
+        },
+        "c2": {
+          "ref": "R03-03",
+          "motivo": "Misma acción: dejar lista la herramienta de migración."
+        },
+        "c3": {
+          "ref": "R03-04",
+          "motivo": "Misma acción principal: generar las credenciales de la cuenta de servicio. El extraído omite el envío por canal seguro, pero describe la misma acción."
+        },
+        "c4": {
+          "ref": null,
+          "motivo": "Une dos acciones en un solo compromiso: preparar y enviar el plan de pruebas (R03-05) junto con la herramienta de migración (R03-03). No describe una única acción de la referencia."
+        }
+      }
+    },
+    "R04": {
+      "extraidos": [
+        "Elaborar las preguntas frecuentes sobre las carpetas y publicarlas",
+        "Pasar las respuestas técnicas para las preguntas frecuentes a Josefina Lagos",
+        "Gestionar con recursos humanos la validación de las horas extra",
+        "Solicitar la renovación del certificado del servidor de correo",
+        "Enviar a Daniela Fuentes la lista de los 20 usuarios del piloto"
+      ],
+      "mapa": {
+        "c1": {
+          "ref": "R04-01",
+          "motivo": "Elaborar y publicar preguntas frecuentes es la misma acción que armar y publicar preguntas frecuentes sobre la migración; 'sobre las carpetas' es un detalle del tema."
+        },
+        "c2": {
+          "ref": "R04-02",
+          "motivo": "Pasar las respuestas técnicas de las preguntas frecuentes a Josefina es la misma acción; solo cambia el responsable mencionado."
+        },
+        "c3": {
+          "ref": "R04-03",
+          "motivo": "Gestionar con RRHH la validación de horas extra es la misma acción que la validación de horas extra de los turnos."
+        },
+        "c4": {
+          "ref": "R04-04",
+          "motivo": "Solicitar la renovación del certificado del servidor de correo coincide exactamente."
+        },
+        "c5": {
+          "ref": "R04-05",
+          "motivo": "Enviar la lista de los 20 usuarios del piloto es la misma acción que enviar la lista de los 20 usuarios del primer grupo del piloto; cambia solo el destinatario, que se evalúa aparte."
+        }
+      }
+    },
+    "R05": {
+      "extraidos": [
+        "Configurar la propuesta de retención en el entorno nuevo",
+        "Instalar el certificado cuando llegue",
+        "Emitir la orden de compra del almacenamiento",
+        "Coordinar la prueba de calendarios con cinco usuarios de gerencia",
+        "Revisar los permisos de delegación de calendario antes de la prueba",
+        "Actualizar la matriz de riesgos y compartirla"
+      ],
+      "mapa": {
+        "c1": {
+          "ref": null,
+          "motivo": "Habla de configurar una 'propuesta' de retención, no de la 'política' de retención de R05-01. Es un objeto distinto, aunque muy parecido; no lo trato como la misma acción."
+        },
+        "c2": {
+          "ref": "R05-02",
+          "motivo": "Misma acción: instalar el certificado cuando llegue."
+        },
+        "c3": {
+          "ref": "R05-03",
+          "motivo": "Misma acción: emitir la orden de compra del almacenamiento."
+        },
+        "c4": {
+          "ref": "R05-04",
+          "motivo": "Misma acción: coordinar la prueba de calendarios con cinco usuarios de gerencia."
+        },
+        "c5": {
+          "ref": "R05-05",
+          "motivo": "Misma acción: revisar los permisos de delegación de calendario; solo añade que sea antes de la prueba, lo que no cambia la acción."
+        },
+        "c6": {
+          "ref": "R05-06",
+          "motivo": "Misma acción: actualizar la matriz de riesgos y compartirla."
+        }
+      }
+    },
+    "R06": {
+      "extraidos": [
+        "Armar el calendario detallado de las olas",
+        "Enviar los avisos de la ola 1",
+        "Realizar la capacitación de los agentes de soporte antes de la ola 1",
+        "Agregar al acta de constitución que el comité de cambios aprueba cada paso de ola",
+        "Preparar la encuesta de satisfacción",
+        "Pasar a Benjamín Ortiz el listado de usuarios de la ola 1 junto con el calendario"
+      ],
+      "mapa": {
+        "c1": {
+          "ref": "R06-01",
+          "motivo": "Misma acción: armar el calendario detallado de las olas."
+        },
+        "c2": {
+          "ref": "R06-02",
+          "motivo": "Misma acción: enviar los avisos de la ola 1."
+        },
+        "c3": {
+          "ref": "R06-03",
+          "motivo": "Realizar la capacitación de los agentes de soporte antes de la ola 1 equivale a capacitar a los agentes antes de la ola 1."
+        },
+        "c4": {
+          "ref": "R06-04",
+          "motivo": "Misma acción: agregar al acta de constitución la aprobación de cada paso de ola por el comité de cambios."
+        },
+        "c5": {
+          "ref": "R06-05",
+          "motivo": "Misma acción: preparar la encuesta de satisfacción."
+        },
+        "c6": {
+          "ref": "R06-06",
+          "motivo": "Misma acción: pasar a Benjamín el listado de usuarios de la ola 1. El añadido 'junto con el calendario' no cambia la acción principal y el responsable se evalúa aparte."
+        }
+      }
+    },
+    "R07": {
+      "extraidos": [
+        "Documentar el procedimiento de rollback",
+        "Agendar una sesión para explicar el entorno a Carla",
+        "Pedir a NubeSur el ajuste del script de migración para incluir los permisos de delegación",
+        "Llevar las notas de las reuniones"
+      ],
+      "mapa": {
+        "c1": {
+          "ref": "R07-01",
+          "motivo": "Misma acción: documentar el procedimiento de rollback."
+        },
+        "c2": {
+          "ref": "R07-02",
+          "motivo": "Misma acción: agendar una sesión para explicar el entorno a Carla."
+        },
+        "c3": {
+          "ref": "R07-03",
+          "motivo": "Misma acción: pedir a NubeSur ajustar el script de migración para los permisos de delegación."
+        },
+        "c4": {
+          "ref": "R07-04",
+          "motivo": "Misma acción: llevar las notas de las reuniones; la referencia especifica 'las próximas reuniones', diferencia menor de alcance que se considera la misma acción."
+        }
+      }
+    }
+  }
+}

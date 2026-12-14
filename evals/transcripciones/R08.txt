@@ -1,0 +1,21 @@
+Reunión: Plan de capacitación - Proyecto Faro (implementación de CRM)
+Fecha: 2026-11-20
+
+[10:00] Martina Silva: Hola. Hoy definimos el plan de capacitación del CRM.
+[10:01] Lucas Herrera: Desde Cumbre Consultores proponemos tres sesiones por área, de dos horas cada una.
+[10:02] Gonzalo Pérez: Ventas no puede dedicar seis horas. Máximo cuatro.
+[10:03] Martina Silva: Entonces acordamos dos sesiones de dos horas para ventas y tres para el resto.
+[10:04] Martina Silva: Lucas, ¿puedes ajustar el plan de capacitación con eso?
+[10:04] Lucas Herrera: Sí, te lo mando el martes.
+[10:05] Isidora Castro: Para las sesiones necesitamos un ambiente de pruebas con datos de ejemplo. Yo lo habilito, pero necesito que ventas me pase un archivo con clientes ficticios.
+[10:06] Gonzalo Pérez: Te lo paso el lunes.
+[10:07] Martina Silva: Isidora, ¿el ambiente para cuándo?
+[10:07] Isidora Castro: Si Gonzalo me lo pasa el lunes, el ambiente queda el miércoles.
+[10:09] Gonzalo Pérez: Me preocupa que los vendedores no usen el CRM si no ven beneficios rápido.
+[10:10] Martina Silva: Buen punto. Gonzalo, ¿puedes identificar dos o tres vendedores que sirvan de embajadores?
+[10:10] Gonzalo Pérez: Sí, tengo nombres en mente. Los confirmo esta semana.
+[10:11] Martina Silva: Esta semana termina hoy, Gonzalo.
+[10:11] Gonzalo Pérez: Jaja, cierto. Entonces el lunes, junto con el archivo.
+[10:13] Lucas Herrera: Nosotros preparamos también un manual rápido de una página por área.
+[10:13] Martina Silva: Perfecto, que esté antes de la primera sesión, el 1 de diciembre.
+[10:14] Martina Silva: Yo agendo las sesiones en los calendarios una vez que llegue el plan. Gracias.

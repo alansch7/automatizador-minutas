@@ -1,0 +1,370 @@
+{
+  "version": "v1",
+  "motor": "reglas",
+  "modelo": null,
+  "conjunto": "desarrollo",
+  "prompt_sha256": null,
+  "esfuerzo": null,
+  "ejecutado": "2026-12-14T13:29:33.225Z",
+  "reuniones": [
+    {
+      "id": "R01",
+      "acta": {
+        "titulo": "Kickoff - Proyecto Orión (migración de correo)",
+        "fecha": "2026-11-02",
+        "asistentes": [
+          "Daniela Fuentes",
+          "Tomás Riquelme",
+          "Camila Rojas",
+          "Josefina Lagos",
+          "Benjamín Ortiz"
+        ],
+        "temas": [],
+        "decisiones": [
+          {
+            "texto": "Acordamos que la fecha se define en el comité del 16 de noviembre",
+            "hablante": "Daniela Fuentes",
+            "hora": "10:12"
+          }
+        ],
+        "compromisos": [
+          {
+            "tarea": "Cerrar el inventario definitivo con las casillas inactivas marcadas",
+            "responsable": "Tomás Riquelme",
+            "fecha": "2026-11-06",
+            "hablante": "Daniela Fuentes",
+            "hora": "10:03",
+            "id": 1
+          },
+          {
+            "tarea": "Enviar la propuesta de retención",
+            "responsable": "Camila Rojas",
+            "fecha": "2026-11-04",
+            "hablante": "Camila Rojas",
+            "hora": "10:05",
+            "id": 2
+          },
+          {
+            "tarea": "Envío la minuta en la tarde",
+            "responsable": "Daniela Fuentes",
+            "fecha": "2026-11-02",
+            "hablante": "Daniela Fuentes",
+            "hora": "10:15",
+            "id": 3
+          }
+        ],
+        "riesgos": [
+          {
+            "texto": "Anotado como riesgo",
+            "hablante": "Daniela Fuentes",
+            "hora": "10:09"
+          }
+        ],
+        "sinResponsable": [
+          {
+            "texto": "Ojo que también hay que revisar las licencias de los buzones compartidos",
+            "hablante": "Camila Rojas",
+            "hora": "10:13"
+          },
+          {
+            "texto": "Eso queda pendiente por ahora, lo vemos en la próxima",
+            "hablante": "Daniela Fuentes",
+            "hora": "10:14"
+          }
+        ]
+      },
+      "tokens_entrada": 0,
+      "tokens_salida": 0,
+      "duracion_ms": 13,
+      "costo_usd": 0,
+      "modelo_respuesta": null,
+      "respaldo": false
+    },
+    {
+      "id": "R02",
+      "acta": {
+        "titulo": "Comité de cambios - Proyecto Orión",
+        "fecha": "2026-11-04",
+        "asistentes": [
+          "Daniela Fuentes",
+          "Ricardo Paz",
+          "Sofía Méndez",
+          "Camila Rojas"
+        ],
+        "temas": [],
+        "decisiones": [
+          {
+            "texto": "Por presupuesto, la RFC-12 no tiene costo adicional, así que de mi parte se aprueba",
+            "hablante": "Sofía Méndez",
+            "hora": "15:05"
+          },
+          {
+            "texto": "Se aprueba la RFC-12 condicionada a la validación de Ricardo",
+            "hablante": "Daniela Fuentes",
+            "hora": "15:06"
+          }
+        ],
+        "compromisos": [
+          {
+            "tarea": "Validar la capacidad del conector",
+            "responsable": "Ricardo Paz",
+            "fecha": "2026-11-09",
+            "hablante": "Daniela Fuentes",
+            "hora": "15:03",
+            "id": 1
+          }
+        ],
+        "riesgos": [
+          {
+            "texto": "Técnicamente no veo problema, pero necesito validar la capacidad del conector",
+            "hablante": "Ricardo Paz",
+            "hora": "15:02"
+          },
+          {
+            "texto": "Una cosa: si ampliamos el piloto, me preocupa que los usuarios de ventas usen reenvío automático a correos personales",
+            "hablante": "Camila Rojas",
+            "hora": "15:13"
+          },
+          {
+            "texto": "Voy a revisar si la política actual bloquea el reenvío externo y les cuento el jueves",
+            "hablante": "Camila Rojas",
+            "hora": "15:14"
+          }
+        ],
+        "sinResponsable": []
+      },
+      "tokens_entrada": 0,
+      "tokens_salida": 0,
+      "duracion_ms": 2,
+      "costo_usd": 0,
+      "modelo_respuesta": null,
+      "respaldo": false
+    },
+    {
+      "id": "R03",
+      "acta": {
+        "titulo": "Seguimiento con proveedor - Proyecto Orión",
+        "fecha": "2026-11-06",
+        "asistentes": [
+          "Daniela Fuentes",
+          "Andrea Valdés",
+          "Tomás Riquelme",
+          "Felipe Soto"
+        ],
+        "temas": [],
+        "decisiones": [],
+        "compromisos": [],
+        "riesgos": [],
+        "sinResponsable": [
+          {
+            "texto": "Nos falta configurar los registros DNS y eso depende de ustedes",
+            "hablante": "Andrea Valdés",
+            "hora": "11:01"
+          }
+        ]
+      },
+      "tokens_entrada": 0,
+      "tokens_salida": 0,
+      "duracion_ms": 2,
+      "costo_usd": 0,
+      "modelo_respuesta": null,
+      "respaldo": false
+    },
+    {
+      "id": "R04",
+      "acta": {
+        "titulo": "Estado semanal - Proyecto Orión",
+        "fecha": "2026-11-10",
+        "asistentes": [
+          "Daniela Fuentes",
+          "Ricardo Paz",
+          "Tomás Riquelme",
+          "Josefina Lagos",
+          "Benjamín Ortiz"
+        ],
+        "temas": [],
+        "decisiones": [
+          {
+            "texto": "De acuerdo, se decide partir el piloto el lunes 16 con 20 usuarios",
+            "hablante": "Daniela Fuentes",
+            "hora": "09:47"
+          }
+        ],
+        "compromisos": [],
+        "riesgos": [
+          {
+            "texto": "Riesgo: el certificado del servidor de correo actual vence el 30 de noviembre",
+            "hablante": "Tomás Riquelme",
+            "hora": "09:42"
+          }
+        ],
+        "sinResponsable": [
+          {
+            "texto": "Hay que aclarar eso",
+            "hablante": "Daniela Fuentes",
+            "hora": "09:35"
+          },
+          {
+            "texto": "Falta que recursos humanos valide las horas extra",
+            "hablante": "Benjamín Ortiz",
+            "hora": "09:39"
+          },
+          {
+            "texto": "Si el corte se atrasa, tenemos que renovarlo",
+            "hablante": "Tomás Riquelme",
+            "hora": "09:42"
+          }
+        ]
+      },
+      "tokens_entrada": 0,
+      "tokens_salida": 0,
+      "duracion_ms": 1,
+      "costo_usd": 0,
+      "modelo_respuesta": null,
+      "respaldo": false
+    },
+    {
+      "id": "R05",
+      "acta": {
+        "titulo": "Revisión de riesgos - Proyecto Orión",
+        "fecha": "2026-11-12",
+        "asistentes": [
+          "Daniela Fuentes",
+          "Camila Rojas",
+          "Tomás Riquelme",
+          "Sofía Méndez",
+          "Nota"
+        ],
+        "temas": [],
+        "decisiones": [],
+        "compromisos": [
+          {
+            "tarea": "Reviso los permisos de delegación de calendario antes de esa prueba",
+            "responsable": "Nota",
+            "fecha": null,
+            "hablante": "Nota",
+            "hora": "",
+            "id": 1
+          },
+          {
+            "tarea": "Actualizo la matriz de riesgos con todo esto y la comparto",
+            "responsable": "Nota",
+            "fecha": "2026-11-13",
+            "hablante": "Nota",
+            "hora": "",
+            "id": 2
+          }
+        ],
+        "riesgos": [
+          {
+            "texto": "Un riesgo nuevo: si el piloto muestra problemas con los calendarios compartidos, no podemos seguir con la ola 1",
+            "hablante": "Nota",
+            "hora": ""
+          }
+        ],
+        "sinResponsable": [
+          {
+            "texto": "La propuesta de retención está aprobada, pero falta configurarla en el entorno nuevo",
+            "hablante": "Nota",
+            "hora": ""
+          },
+          {
+            "texto": "Ahora hay que emitir la orden de compra; yo la emito esta semana",
+            "hablante": "Nota",
+            "hora": ""
+          }
+        ]
+      },
+      "tokens_entrada": 0,
+      "tokens_salida": 0,
+      "duracion_ms": 1,
+      "costo_usd": 0,
+      "modelo_respuesta": null,
+      "respaldo": false
+    },
+    {
+      "id": "R06",
+      "acta": {
+        "titulo": "Planificación de olas - Proyecto Orión",
+        "fecha": "2026-11-16",
+        "asistentes": [
+          "Daniela Fuentes",
+          "Ricardo Paz",
+          "Josefina Lagos",
+          "Benjamín Ortiz"
+        ],
+        "temas": [],
+        "decisiones": [
+          {
+            "texto": "Acordamos tres olas en ese orden",
+            "hablante": "Daniela Fuentes",
+            "hora": "12:02"
+          },
+          {
+            "texto": "Ok, se decide que el comité de cambios aprueba cada paso de ola",
+            "hablante": "Daniela Fuentes",
+            "hora": "12:08"
+          }
+        ],
+        "compromisos": [],
+        "riesgos": [],
+        "sinResponsable": [
+          {
+            "texto": "Tenemos que definir quién aprueba el paso de una ola a la siguiente",
+            "hablante": "Daniela Fuentes",
+            "hora": "12:07"
+          }
+        ]
+      },
+      "tokens_entrada": 0,
+      "tokens_salida": 0,
+      "duracion_ms": 1,
+      "costo_usd": 0,
+      "modelo_respuesta": null,
+      "respaldo": false
+    },
+    {
+      "id": "R07",
+      "acta": {
+        "titulo": "Coordinación - Proyecto Orión",
+        "fecha": "2026-11-18",
+        "asistentes": [
+          "Daniela Fuentes",
+          "Carla Núñez",
+          "Tomás Riquelme",
+          "Camila Rojas"
+        ],
+        "temas": [],
+        "decisiones": [],
+        "compromisos": [],
+        "riesgos": [
+          {
+            "texto": "Hoy no alcanzamos, dejémoslo para después de la ola 1",
+            "hablante": "Daniela Fuentes",
+            "hora": "14:11"
+          }
+        ],
+        "sinResponsable": [
+          {
+            "texto": "Para la ola 1 hay que incluirlo en el script de migración",
+            "hablante": "Camila Rojas",
+            "hora": "14:07"
+          }
+        ]
+      },
+      "tokens_entrada": 0,
+      "tokens_salida": 0,
+      "duracion_ms": 1,
+      "costo_usd": 0,
+      "modelo_respuesta": null,
+      "respaldo": false
+    }
+  ],
+  "totales": {
+    "reuniones": 7,
+    "errores": 0,
+    "tokens_entrada": 0,
+    "tokens_salida": 0,
+    "costo_usd": 0
+  }
+}

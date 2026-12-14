@@ -1,0 +1,24 @@
+Reunión: Estado semanal - Proyecto Orión
+Fecha: 2026-11-10
+
+[09:30] Daniela Fuentes: Buenos días. Repasemos el estado y después vemos riesgos.
+[09:31] Ricardo Paz: Validé el conector esta mañana. Aguanta los 50 usuarios sin problema, así que el piloto puede avanzar.
+[09:32] Daniela Fuentes: Excelente. Tomás, ¿los DNS?
+[09:33] Tomás Riquelme: Redes los aplicó ayer, ya está.
+[09:34] Josefina Lagos: El aviso a usuarios salió el jueves. Tuvimos varias preguntas sobre si se pierden las carpetas.
+[09:35] Daniela Fuentes: Hay que aclarar eso. ¿Alguien arma unas preguntas frecuentes?
+[09:35] Josefina Lagos: Eso lo veo yo, con ayuda de Benjamín para la parte técnica.
+[09:36] Benjamín Ortiz: Sí, le paso las respuestas técnicas a Josefina mañana.
+[09:37] Daniela Fuentes: ¿Y las preguntas frecuentes publicadas para cuándo?
+[09:37] Josefina Lagos: Para el viernes.
+[09:39] Benjamín Ortiz: Sobre los turnos: presenté la propuesta ayer y quedó aprobada. Falta que recursos humanos valide las horas extra.
+[09:40] Daniela Fuentes: Eso lo gestiono yo con recursos humanos esta semana.
+[09:42] Tomás Riquelme: Riesgo: el certificado del servidor de correo actual vence el 30 de noviembre. Si el corte se atrasa, tenemos que renovarlo.
+[09:43] Daniela Fuentes: ¿Cuánto toma renovarlo?
+[09:43] Tomás Riquelme: Una semana, más o menos. Para no arriesgarnos, dejo solicitada la renovación igual, por si acaso.
+[09:44] Daniela Fuentes: Bien, hazlo. ¿Para cuándo queda solicitada?
+[09:44] Tomás Riquelme: Mañana a primera hora.
+[09:46] Ricardo Paz: Por último, el piloto: propongo partir el lunes 16 con un primer grupo de 20 usuarios.
+[09:47] Daniela Fuentes: De acuerdo, se decide partir el piloto el lunes 16 con 20 usuarios. Ricardo, mándame la lista de los 20.
+[09:47] Ricardo Paz: Te la mando el jueves.
+[09:48] Daniela Fuentes: Perfecto, gracias.

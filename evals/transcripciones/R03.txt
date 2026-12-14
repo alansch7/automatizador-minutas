@@ -1,0 +1,18 @@
+Reunión: Seguimiento con proveedor - Proyecto Orión
+Fecha: 2026-11-06
+
+[11:00] Daniela Fuentes: Andrea, ¿cómo va la configuración del entorno de destino?
+[11:01] Andrea Valdés: Vamos en un 70%. Nos falta configurar los registros DNS y eso depende de ustedes.
+[11:02] Tomás Riquelme: Los DNS los maneja el equipo de redes. Nosotros les abrimos el ticket hoy.
+[11:03] Daniela Fuentes: Ya, ¿y en cuánto tiempo los aplica redes?
+[11:04] Tomás Riquelme: Normalmente tres días hábiles, así que debería estar el miércoles.
+[11:05] Felipe Soto: De nuestro lado, el equipo de NubeSur deja lista la herramienta de migración la próxima semana.
+[11:06] Daniela Fuentes: ¿Pueden ser más precisos con la fecha?
+[11:06] Felipe Soto: Digamos el jueves 12.
+[11:08] Andrea Valdés: También necesitamos las credenciales de la cuenta de servicio. Eso lo tiene que generar alguien de ustedes.
+[11:09] Tomás Riquelme: Yo o Benjamín las generamos, lo coordinamos entre los dos para el lunes.
+[11:10] Daniela Fuentes: Ojo que las credenciales se envían por el canal seguro, no por correo.
+[11:11] Andrea Valdés: Entendido. Otra cosa: el piloto con 50 usuarios, ¿sigue en pie?
+[11:12] Daniela Fuentes: Sí, se aprobó el miércoles. Felipe, ¿pueden preparar el plan de pruebas del piloto?
+[11:13] Felipe Soto: Claro, lo enviamos junto con la herramienta.
+[11:14] Daniela Fuentes: Bueno, quedamos así. Nos vemos el próximo viernes.

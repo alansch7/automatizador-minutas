@@ -4,6 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Automatizador de minutas</title>
+  <meta name="description" content="Convierte la transcripción de una reunión en un acta con decisiones, compromisos, responsables y fechas. Motor de reglas en el navegador y motor de IA evaluado contra un set de referencia. Datos de ejemplo.">
+  <meta property="og:title" content="Automatizador de minutas">
+  <meta property="og:description" content="De transcripción a acta: decisiones, compromisos, responsables y fechas. Dos motores (reglas e IA) con evaluación reproducible. Datos de ejemplo.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://alansch7.github.io/automatizador-minutas/">
+  <meta property="og:image" content="https://alansch7.github.io/automatizador-minutas/docs/acta.jpg">
+  <meta property="og:locale" content="es_CL">
+  <meta name="twitter:card" content="summary_large_image">
   <style>
     :root { --bg:#f6f7f9; --panel:#fff; --texto:#1d2330; --suave:#5f6b7a; --borde:#e2e6ec; --acento:#2f5bd3; --malo:#c0392b; --malo-bg:#fbe4e1; --alerta:#b7791f; --alerta-bg:#fbf0d9; --neutro-bg:#eef1f5; color-scheme: light; }
     @media (prefers-color-scheme: dark) {
@@ -39,13 +47,15 @@
     .stats span { background:var(--neutro-bg); border-radius:8px; padding:.25rem .6rem; font-size:.8rem; }
     .vacio { color:var(--suave); font-style:italic; }
     .aviso { color:var(--suave); font-size:.8rem; }
+    .motor-ia { margin:.5rem 0 0; padding:.4rem .6rem; border-radius:8px; background:var(--neutro-bg); color:var(--suave); font-size:.8rem; }
+    code { font-size:.85em; }
     @media (max-width:900px) { main { grid-template-columns:1fr; padding:16px; } header { padding:16px; } textarea { min-height:300px; } }
   </style>
 </head>
 <body>
   <header>
     <h1>Automatizador de minutas</h1>
-    <p>Pega una transcripción y obtén el acta con decisiones, compromisos, responsables y fechas. Todo corre en tu navegador.</p>
+    <p>Pega una transcripción y obtén el acta con decisiones, compromisos, responsables y fechas. El motor de reglas corre en tu navegador; el de IA se muestra precalculado.</p>
   </header>
   <main>
     <section class="panel">
@@ -54,6 +64,10 @@
           <option value="">Cargar ejemplo…</option>
           <option value="ejemplos/seguimiento-semanal.txt">Seguimiento semanal (migración intranet)</option>
           <option value="ejemplos/comite-cambios.txt">Comité de cambios (tienda online)</option>
+        </select>
+        <select id="motor" aria-label="Motor de extracción">
+          <option value="reglas">Reglas</option>
+          <option value="ia">IA (resultado precalculado)</option>
         </select>
         <span class="sep"></span>
         <button id="generar" class="primario">Generar acta</button>
@@ -79,13 +93,22 @@
       const $ = (s) => document.querySelector(s);
       const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
       let actual = null;
+      let ejemploCargado = null; // { ruta, texto } del último ejemplo cargado
 
       function fuente(x) { return `<span class="fuente">— ${esc(x.hablante)}${x.hora ? ' · ' + esc(x.hora) : ''}</span>`; }
       function lista(arr, fn, vacio) { return arr.length ? `<ul>${arr.map((x) => `<li>${fn(x)}</li>`).join('')}</ul>` : `<p class="vacio">${vacio}</p>`; }
 
-      function render(acta) {
+      function infoIA(m) {
+        if (!m) return '';
+        const partes = [`Generado con IA: <code>${esc(m.modelo_respuesta || m.modelo)}</code>`, `prompt ${esc(m.version_prompt)}`];
+        if (m.duracion_ms != null) partes.push(`${(m.duracion_ms / 1000).toFixed(1)} s`);
+        if (m.costo_usd != null) partes.push(`US$ ${Number(m.costo_usd).toFixed(4)}`);
+        return `<p class="motor-ia">${partes.join(' · ')}. Resultado guardado: la clave de la API nunca llega al navegador.</p>`;
+      }
+
+      function render(acta, metaIA) {
         const f = Minutas.formatearFecha;
-        $('#acta').innerHTML = `
+        $('#acta').innerHTML = infoIA(metaIA) + `
           <h2>${esc(acta.titulo)}</h2>
           <p class="meta">${f(acta.fecha)} · ${esc(acta.asistentes.join(', '))}</p>
           <div class="stats">
@@ -103,12 +126,37 @@
           <h3>Pendientes sin responsable</h3>${lista(acta.sinResponsable, (p) => `${esc(p.texto)} ${fuente(p)}`, 'Todo tiene dueño.')}`;
       }
 
-      function generar() {
+      function habilitar(si) { ['#copiar', '#descargar', '#csv'].forEach((s) => ($(s).disabled = !si)); }
+      function mensaje(html) { actual = null; habilitar(false); $('#acta').innerHTML = `<p class="vacio">${html}</p>`; }
+
+      // Ruta del resultado precalculado de un ejemplo: ejemplos/x.txt -> ejemplos/ia/x.json
+      const rutaIA = (ruta) => ruta.replace(/^ejemplos\/(.+)\.txt$/, 'ejemplos/ia/$1.json');
+
+      async function generarIA(texto) {
+        if (!ejemploCargado || ejemploCargado.texto.trim() !== texto) {
+          return mensaje('El motor de IA no corre en el navegador (no hay clave aquí). Elige un ejemplo sin editarlo para ver su resultado precalculado, o usa la CLI: <code>node src/cli.js archivo.txt --motor ia</code>.');
+        }
+        const ruta = rutaIA(ejemploCargado.ruta);
+        try {
+          const r = await fetch(ruta);
+          if (!r.ok) throw new Error(r.status);
+          const datos = await r.json();
+          const { motor, ...acta } = datos;
+          actual = acta;
+          render(acta, motor);
+          habilitar(true);
+        } catch (_) {
+          mensaje(`Todavía no hay resultado de IA guardado para este ejemplo (<code>${esc(ruta)}</code>).`);
+        }
+      }
+
+      async function generar() {
         const texto = $('#entrada').value.trim();
         if (!texto) return;
+        if ($('#motor').value === 'ia') return generarIA(texto);
         actual = Minutas.generarActa(texto);
         render(actual);
-        ['#copiar', '#descargar', '#csv'].forEach((s) => ($(s).disabled = false));
+        habilitar(true);
       }
 
       function descargar(nombre, contenido, tipo) {
@@ -120,13 +168,16 @@
       }
 
       $('#generar').addEventListener('click', generar);
+      $('#motor').addEventListener('change', generar);
       $('#entrada').addEventListener('keydown', (e) => { if (e.key === 'Enter' && (e.ctrlKey || e.metaKey)) generar(); });
 
       $('#ejemplo').addEventListener('change', async (e) => {
         if (!e.target.value) return;
         try {
           const r = await fetch(e.target.value);
-          $('#entrada').value = await r.text();
+          const texto = await r.text();
+          ejemploCargado = { ruta: e.target.value, texto };
+          $('#entrada').value = texto;
           generar();
         } catch (_) {
           $('#acta').innerHTML = '<p class="vacio">No se pudo cargar el ejemplo. Si abriste el archivo con doble clic, usa GitHub Pages o un servidor local (npx serve).</p>';

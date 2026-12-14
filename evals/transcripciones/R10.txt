@@ -1,0 +1,19 @@
+Reunión: Seguimiento - Proyecto Faro (implementación de CRM)
+Fecha: 2026-11-26
+
+[09:00] Martina Silva: Revisemos pendientes. Lucas, el plan de capacitación llegó el martes, gracias.
+[09:01] Lucas Herrera: De nada. Ya incorporamos los comentarios de ventas.
+[09:02] Isidora Castro: El ambiente de pruebas está arriba desde ayer.
+[09:03] Gonzalo Pérez: Los embajadores son Paula Reyes y Diego Fuentes. Les avisé el lunes.
+[09:04] Martina Silva: Buenísimo. Gonzalo, ¿les puedes pedir que prueben el ambiente antes de la capacitación?
+[09:04] Gonzalo Pérez: Sí, les pido que lo prueben el viernes y te cuento el lunes cómo les fue.
+[09:06] Lucas Herrera: Íbamos a hacer una sesión extra para jefaturas, ¿la mantenemos?
+[09:07] Martina Silva: No, olvídala. Las jefaturas van con su área.
+[09:08] Isidora Castro: Hay que definir quién da de alta a los usuarios nuevos después del lanzamiento.
+[09:09] Martina Silva: Debería ser la mesa de ayuda de TI. Isidora, ¿lo puedes conversar con tu jefatura y confirmarlo?
+[09:09] Isidora Castro: Sí, lo confirmo el próximo miércoles.
+[09:11] Lucas Herrera: El manual rápido está casi listo. Lo enviamos mañana.
+[09:12] Martina Silva: Perfecto. Yo iba a mandar un correo a toda la empresa anunciando el CRM, pero mejor que lo mande gerencia general.
+[09:12] Gonzalo Pérez: ¿Quién le pide eso a gerencia?
+[09:13] Martina Silva: Yo se lo pido hoy.
+[09:14] Martina Silva: Listo, nos vemos el próximo jueves.

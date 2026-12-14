@@ -1,0 +1,19 @@
+Reunión: Revisión de riesgos - Proyecto Orión
+Fecha: 2026-11-12
+Asistentes: Daniela Fuentes, Camila Rojas, Tomás Riquelme, Sofía Méndez
+Nota: la transcripción automática no identificó a los hablantes por nombre.
+
+[16:00] Hablante 1: Bueno, partamos. Camila, tú tenías el tema de la retención.
+[16:01] Hablante 2: Sí. La propuesta de retención está aprobada, pero falta configurarla en el entorno nuevo. Yo la configuro antes del piloto, o sea antes del lunes 16.
+[16:02] Hablante 1: Perfecto. Tomás, ¿y el certificado?
+[16:03] Hablante 3: Solicitado. Debería llegar en una semana. Cuando llegue lo instalo, calculo que el jueves 19.
+[16:04] Hablante 1: Sofía, ¿cómo quedó la cotización de almacenamiento?
+[16:05] Hablante 4: Pasó por el comité financiero y se aprobó. Ahora hay que emitir la orden de compra; yo la emito esta semana.
+[16:06] Hablante 1: Bien. Un riesgo nuevo: si el piloto muestra problemas con los calendarios compartidos, no podemos seguir con la ola 1.
+[16:07] Hablante 3: Para eso propongo hacer una prueba específica de calendarios con cinco usuarios de gerencia.
+[16:08] Hablante 1: Me parece. Tomás, ¿la coordinas tú?
+[16:08] Hablante 3: Sí, la coordino para el martes 17.
+[16:09] Hablante 2: Y yo reviso los permisos de delegación de calendario antes de esa prueba.
+[16:10] Hablante 1: Ok. Yo actualizo la matriz de riesgos con todo esto y la comparto mañana.
+[16:11] Hablante 4: Una consulta, ¿se necesita algo más de finanzas?
+[16:11] Hablante 1: Por ahora no. Gracias a todos.

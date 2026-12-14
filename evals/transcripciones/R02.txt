@@ -1,0 +1,20 @@
+Reunión: Comité de cambios - Proyecto Orión
+Fecha: 2026-11-04
+
+[15:00] Daniela Fuentes: Partamos con las solicitudes de cambio. La primera es la RFC-12: extender el piloto a 50 usuarios de ventas.
+[15:02] Ricardo Paz: Técnicamente no veo problema, pero necesito validar la capacidad del conector antes.
+[15:03] Daniela Fuentes: Ricardo, ¿puedes validar la capacidad del conector antes del lunes?
+[15:03] Ricardo Paz: Esta semana no puedo, estoy con el cierre de otro proyecto. Lo puedo ver el martes 10.
+[15:04] Daniela Fuentes: Ok, martes 10 entonces.
+[15:05] Sofía Méndez: Por presupuesto, la RFC-12 no tiene costo adicional, así que de mi parte se aprueba.
+[15:06] Daniela Fuentes: Se aprueba la RFC-12 condicionada a la validación de Ricardo.
+[15:07] Daniela Fuentes: Siguiente: RFC-13, contratar almacenamiento adicional para archivado.
+[15:08] Sofía Méndez: Esa tiene un costo de 3.200 dólares al año. Necesito la cotización formal para pasarla a aprobación.
+[15:09] Camila Rojas: Le puedo pedir la cotización al proveedor.
+[15:09] Daniela Fuentes: No, mejor que la pida Ricardo, él tiene el contacto comercial. Ricardo, ¿te queda bien para el viernes?
+[15:10] Ricardo Paz: Sí, el viernes la tienen.
+[15:11] Sofía Méndez: Cuando llegue la cotización, yo la paso al comité financiero de la semana siguiente.
+[15:12] Daniela Fuentes: La RFC-13 queda en espera hasta tener la cotización.
+[15:13] Camila Rojas: Una cosa: si ampliamos el piloto, me preocupa que los usuarios de ventas usen reenvío automático a correos personales.
+[15:14] Camila Rojas: Voy a revisar si la política actual bloquea el reenvío externo y les cuento el jueves.
+[15:15] Daniela Fuentes: Perfecto. Cerramos aquí.

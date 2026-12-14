@@ -1,0 +1,36 @@
+﻿reunion,clave,resultado,tarea,responsable,fecha,ref,tarea_ref,responsable_ok,fecha_ok,origen,motivo
+R01,c1,CORRECTO,Cerrar el inventario definitivo con las casillas inactivas marcadas,Tomás Riquelme,2026-11-06,R01-01,Cerrar el inventario definitivo de casillas con las inactivas marcadas,true,true,juez,Describe la misma acción: cerrar el inventario definitivo de casillas con las inactivas marcadas.
+R01,c2,CORRECTO,Enviar la propuesta de retención,Camila Rojas,2026-11-04,R01-02,Enviar la propuesta de política de retención,true,true,juez,Enviar la propuesta de retención corresponde a enviar la propuesta de política de retención.
+R01,c3,CORRECTO,Envío la minuta en la tarde,Daniela Fuentes,2026-11-02,R01-05,Enviar la minuta de la reunión,true,true,juez,"Enviar la minuta; la indicación de hora (en la tarde) no cambia la acción, y el responsable y la fecha se evalúan aparte."
+R01,,OMITIDO,,,,R01-03,Dejar listo para revisión el borrador del primer aviso a usuarios,,,,
+R01,,OMITIDO,,,,R01-04,Presentar propuesta de turnos de soporte para el fin de semana del corte,,,,
+R02,c1,CORRECTO,Validar la capacidad del conector,Ricardo Paz,2026-11-09,R02-01,Validar la capacidad del conector,true,false,juez,Describe la misma acción: validar la capacidad del conector.
+R02,,OMITIDO,,,,R02-02,Pedir al proveedor la cotización formal del almacenamiento adicional,,,,
+R02,,OMITIDO,,,,R02-03,Pasar la cotización al comité financiero,,,,
+R02,,OMITIDO,,,,R02-04,Revisar si la política actual bloquea el reenvío externo e informar,,,,
+R03,,OMITIDO,,,,R03-01,Abrir ticket al equipo de redes para los registros DNS,,,,
+R03,,OMITIDO,,,,R03-02,Aplicar los registros DNS,,,,
+R03,,OMITIDO,,,,R03-03,Dejar lista la herramienta de migración,,,,
+R03,,OMITIDO,,,,R03-04,Generar las credenciales de la cuenta de servicio y enviarlas por canal seguro,,,,
+R03,,OMITIDO,,,,R03-05,Preparar y enviar el plan de pruebas del piloto,,,,
+R04,,OMITIDO,,,,R04-01,Armar y publicar preguntas frecuentes sobre la migración,,,,
+R04,,OMITIDO,,,,R04-02,Pasar a Josefina las respuestas técnicas para las preguntas frecuentes,,,,
+R04,,OMITIDO,,,,R04-03,Gestionar con recursos humanos la validación de horas extra de los turnos,,,,
+R04,,OMITIDO,,,,R04-04,Solicitar la renovación del certificado del servidor de correo,,,,
+R04,,OMITIDO,,,,R04-05,Enviar la lista de los 20 usuarios del primer grupo del piloto,,,,
+R05,c1,CORRECTO,Reviso los permisos de delegación de calendario antes de esa prueba,Nota,,R05-05,Revisar los permisos de delegación de calendario,false,false,juez,"Describe la misma acción: revisar los permisos de delegación de calendario. La mención de la prueba es contexto temporal, no cambia la acción."
+R05,c2,CORRECTO,Actualizo la matriz de riesgos con todo esto y la comparto,Nota,2026-11-13,R05-06,Actualizar y compartir la matriz de riesgos,false,true,juez,Describe la misma acción: actualizar y compartir la matriz de riesgos.
+R05,,OMITIDO,,,,R05-01,Configurar la política de retención en el entorno nuevo,,,,
+R05,,OMITIDO,,,,R05-02,Instalar el certificado cuando llegue,,,,
+R05,,OMITIDO,,,,R05-03,Emitir la orden de compra del almacenamiento,,,,
+R05,,OMITIDO,,,,R05-04,Coordinar la prueba de calendarios con cinco usuarios de gerencia,,,,
+R06,,OMITIDO,,,,R06-01,Armar el calendario detallado de olas,,,,
+R06,,OMITIDO,,,,R06-02,Enviar los avisos de la ola 1,,,,
+R06,,OMITIDO,,,,R06-03,Capacitar a los agentes de soporte antes de la ola 1,,,,
+R06,,OMITIDO,,,,R06-04,Agregar al acta de constitución que el comité de cambios aprueba cada paso de ola,,,,
+R06,,OMITIDO,,,,R06-05,Preparar la encuesta de satisfacción,,,,
+R06,,OMITIDO,,,,R06-06,Pasar a Benjamín el listado de usuarios de la ola 1,,,,
+R07,,OMITIDO,,,,R07-01,Documentar el procedimiento de rollback,,,,
+R07,,OMITIDO,,,,R07-02,Agendar una sesión para explicarle el entorno a Carla,,,,
+R07,,OMITIDO,,,,R07-03,Pedir a NubeSur que ajuste el script de migración por los permisos de delegación,,,,
+R07,,OMITIDO,,,,R07-04,Llevar las notas de las próximas reuniones,,,,

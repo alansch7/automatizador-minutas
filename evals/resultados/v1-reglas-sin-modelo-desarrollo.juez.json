@@ -1,0 +1,53 @@
+{
+  "modelo_juez": "claude-haiku-5-5",
+  "reuniones": {
+    "R01": {
+      "extraidos": [
+        "Cerrar el inventario definitivo con las casillas inactivas marcadas",
+        "Enviar la propuesta de retención",
+        "Envío la minuta en la tarde"
+      ],
+      "mapa": {
+        "c1": {
+          "ref": "R01-01",
+          "motivo": "Describe la misma acción: cerrar el inventario definitivo de casillas con las inactivas marcadas."
+        },
+        "c2": {
+          "ref": "R01-02",
+          "motivo": "Enviar la propuesta de retención corresponde a enviar la propuesta de política de retención."
+        },
+        "c3": {
+          "ref": "R01-05",
+          "motivo": "Enviar la minuta; la indicación de hora (en la tarde) no cambia la acción, y el responsable y la fecha se evalúan aparte."
+        }
+      }
+    },
+    "R02": {
+      "extraidos": [
+        "Validar la capacidad del conector"
+      ],
+      "mapa": {
+        "c1": {
+          "ref": "R02-01",
+          "motivo": "Describe la misma acción: validar la capacidad del conector."
+        }
+      }
+    },
+    "R05": {
+      "extraidos": [
+        "Reviso los permisos de delegación de calendario antes de esa prueba",
+        "Actualizo la matriz de riesgos con todo esto y la comparto"
+      ],
+      "mapa": {
+        "c1": {
+          "ref": "R05-05",
+          "motivo": "Describe la misma acción: revisar los permisos de delegación de calendario. La mención de la prueba es contexto temporal, no cambia la acción."
+        },
+        "c2": {
+          "ref": "R05-06",
+          "motivo": "Describe la misma acción: actualizar y compartir la matriz de riesgos."
+        }
+      }
+    }
+  }
+}

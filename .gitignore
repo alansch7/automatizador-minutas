@@ -1,2 +1,7 @@
 node_modules/
 .DS_Store
+
+# Credenciales locales: nunca se suben
+.env
+.env.*
+!.env.example

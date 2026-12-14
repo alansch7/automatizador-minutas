@@ -1,0 +1,19 @@
+Reunión: Coordinación - Proyecto Orión
+Fecha: 2026-11-18
+
+[14:00] Daniela Fuentes: Les presento a Carla Núñez, que se suma como analista al proyecto.
+[14:01] Carla Núñez: Hola a todos, encantada.
+[14:02] Daniela Fuentes: Tomás, tú ibas a documentar el procedimiento de rollback, ¿cierto?
+[14:02] Tomás Riquelme: Sí, pero estoy con el certificado y la prueba de calendarios. ¿Lo puede tomar Carla?
+[14:03] Daniela Fuentes: Me parece. Carla, ¿te haces cargo del procedimiento de rollback? Tomás te explica el contexto.
+[14:03] Carla Núñez: Sí, lo tomo. ¿Para cuándo lo necesitan?
+[14:04] Daniela Fuentes: Para el martes 24.
+[14:04] Tomás Riquelme: Carla, te agendo una sesión mañana para explicarte el entorno.
+[14:06] Camila Rojas: Sobre la prueba de calendarios: salió bien, pero dos gerentes perdieron los permisos de delegación.
+[14:07] Camila Rojas: Ya lo corregí a mano. Para la ola 1 hay que incluirlo en el script de migración.
+[14:08] Tomás Riquelme: Yo pensaba ajustar el script, pero mejor que lo haga el proveedor, ellos lo mantienen.
+[14:08] Daniela Fuentes: De acuerdo. Yo le pido a NubeSur el ajuste del script hoy.
+[14:10] Camila Rojas: Otra cosa: estaba pensando en hacer una auditoría de permisos completa.
+[14:11] Daniela Fuentes: Hoy no alcanzamos, dejémoslo para después de la ola 1.
+[14:12] Carla Núñez: ¿Quieren que tome notas en las próximas reuniones?
+[14:12] Daniela Fuentes: Sí, desde la próxima semana tú llevas las notas. Gracias a todos.

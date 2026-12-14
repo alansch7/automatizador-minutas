@@ -1,0 +1,648 @@
+{
+  "version": "v1",
+  "motor": "ia",
+  "modelo": "claude-sonnet-5-5",
+  "conjunto": "desarrollo",
+  "prompt_sha256": "4ba7266bfb36",
+  "esfuerzo": "medium",
+  "ejecutado": "2026-12-14T13:32:24.125Z",
+  "reuniones": [
+    {
+      "id": "R01",
+      "acta": {
+        "titulo": "Kickoff - Proyecto Orión (migración de correo)",
+        "fecha": "2026-11-02",
+        "asistentes": [
+          "Daniela Fuentes",
+          "Tomás Riquelme",
+          "Camila Rojas",
+          "Josefina Lagos",
+          "Benjamín Ortiz"
+        ],
+        "temas": [
+          "Alcance de la migración de correo",
+          "Inventario de casillas y buzones compartidos",
+          "Política de retención",
+          "Comunicaciones a usuarios",
+          "Refuerzo de mesa de ayuda el día del corte",
+          "Fecha de corte",
+          "Licencias de buzones compartidos"
+        ],
+        "decisiones": [
+          {
+            "texto": "La fecha de corte se define en el comité del 16 de noviembre",
+            "hablante": "Daniela Fuentes",
+            "hora": "10:12"
+          }
+        ],
+        "compromisos": [
+          {
+            "tarea": "Cerrar el inventario definitivo con las casillas inactivas marcadas",
+            "responsable": "Tomás Riquelme",
+            "fecha": "2026-11-06",
+            "hablante": "Tomás Riquelme",
+            "hora": "10:03",
+            "id": 1
+          },
+          {
+            "tarea": "Enviar la propuesta de retención",
+            "responsable": "Camila Rojas",
+            "fecha": "2026-11-04",
+            "hablante": "Camila Rojas",
+            "hora": "10:05",
+            "id": 2
+          },
+          {
+            "tarea": "Dejar listo para revisión el borrador del primer aviso a usuarios",
+            "responsable": "Josefina Lagos",
+            "fecha": "2026-11-03",
+            "hablante": "Josefina Lagos",
+            "hora": "10:07",
+            "id": 3
+          },
+          {
+            "tarea": "Presentar una propuesta de turnos de soporte para el fin de semana del corte",
+            "responsable": "Benjamín Ortiz",
+            "fecha": "2026-11-09",
+            "hablante": "Benjamín Ortiz",
+            "hora": "10:09",
+            "id": 4
+          },
+          {
+            "tarea": "Enviar la minuta de la reunión",
+            "responsable": "Daniela Fuentes",
+            "fecha": "2026-11-02",
+            "hablante": "Daniela Fuentes",
+            "hora": "10:15",
+            "id": 5
+          }
+        ],
+        "riesgos": [
+          {
+            "texto": "La mesa de ayuda puede colapsar el día del corte si no se refuerzan los turnos de soporte",
+            "hablante": "Benjamín Ortiz",
+            "hora": "10:08"
+          }
+        ],
+        "sinResponsable": [
+          {
+            "texto": "Revisar las licencias de los buzones compartidos (postergado a la próxima reunión)",
+            "hablante": "Camila Rojas",
+            "hora": "10:13"
+          }
+        ]
+      },
+      "tokens_entrada": 3393,
+      "tokens_salida": 896,
+      "duracion_ms": 5249,
+      "costo_usd": 0.016969,
+      "modelo_respuesta": "claude-sonnet-5-5",
+      "respaldo": false
+    },
+    {
+      "id": "R02",
+      "acta": {
+        "titulo": "Comité de cambios - Proyecto Orión",
+        "fecha": "2026-11-04",
+        "asistentes": [
+          "Daniela Fuentes",
+          "Ricardo Paz",
+          "Sofía Méndez",
+          "Camila Rojas"
+        ],
+        "temas": [
+          "RFC-12: extender el piloto a 50 usuarios de ventas",
+          "RFC-13: almacenamiento adicional para archivado",
+          "Riesgo de reenvío automático a correos personales"
+        ],
+        "decisiones": [
+          {
+            "texto": "Se aprueba la RFC-12 condicionada a la validación de capacidad del conector por Ricardo",
+            "hablante": "Daniela Fuentes",
+            "hora": "15:06"
+          },
+          {
+            "texto": "La RFC-13 queda en espera hasta tener la cotización formal",
+            "hablante": "Daniela Fuentes",
+            "hora": "15:12"
+          }
+        ],
+        "compromisos": [
+          {
+            "tarea": "Validar la capacidad del conector",
+            "responsable": "Ricardo Paz",
+            "fecha": "2026-11-10",
+            "hablante": "Ricardo Paz",
+            "hora": "15:03",
+            "id": 1
+          },
+          {
+            "tarea": "Obtener la cotización formal del almacenamiento adicional con el proveedor",
+            "responsable": "Ricardo Paz",
+            "fecha": "2026-11-06",
+            "hablante": "Ricardo Paz",
+            "hora": "15:10",
+            "id": 2
+          },
+          {
+            "tarea": "Pasar la cotización al comité financiero de la semana siguiente a su llegada",
+            "responsable": "Sofía Méndez",
+            "fecha": null,
+            "hablante": "Sofía Méndez",
+            "hora": "15:11",
+            "id": 3
+          },
+          {
+            "tarea": "Revisar si la política actual bloquea el reenvío externo de correos e informar",
+            "responsable": "Camila Rojas",
+            "fecha": "2026-11-05",
+            "hablante": "Camila Rojas",
+            "hora": "15:14",
+            "id": 4
+          }
+        ],
+        "riesgos": [
+          {
+            "texto": "Los usuarios de ventas podrían usar reenvío automático a correos personales si se amplía el piloto",
+            "hablante": "Camila Rojas",
+            "hora": "15:13"
+          },
+          {
+            "texto": "Posible falta de capacidad del conector para ampliar el piloto, pendiente de validación",
+            "hablante": "Ricardo Paz",
+            "hora": "15:02"
+          }
+        ],
+        "sinResponsable": []
+      },
+      "tokens_entrada": 3420,
+      "tokens_salida": 838,
+      "duracion_ms": 5206,
+      "costo_usd": 0.010573,
+      "modelo_respuesta": "claude-sonnet-5-5",
+      "respaldo": false
+    },
+    {
+      "id": "R03",
+      "acta": {
+        "titulo": "Seguimiento con proveedor - Proyecto Orión",
+        "fecha": "2026-11-06",
+        "asistentes": [
+          "Daniela Fuentes",
+          "Andrea Valdés",
+          "Tomás Riquelme",
+          "Felipe Soto"
+        ],
+        "temas": [
+          "Avance de la configuración del entorno de destino",
+          "Registros DNS y ticket al equipo de redes",
+          "Herramienta de migración de NubeSur",
+          "Credenciales de la cuenta de servicio",
+          "Piloto con 50 usuarios y plan de pruebas"
+        ],
+        "decisiones": [
+          {
+            "texto": "Las credenciales se envían por el canal seguro, no por correo",
+            "hablante": "Daniela Fuentes",
+            "hora": "11:10"
+          }
+        ],
+        "compromisos": [
+          {
+            "tarea": "Abrir el ticket al equipo de redes para los registros DNS",
+            "responsable": "Tomás Riquelme",
+            "fecha": "2026-11-06",
+            "hablante": "Tomás Riquelme",
+            "hora": "11:02",
+            "id": 1
+          },
+          {
+            "tarea": "Dejar lista la herramienta de migración",
+            "responsable": "Equipo de NubeSur",
+            "fecha": "2026-11-12",
+            "hablante": "Felipe Soto",
+            "hora": "11:06",
+            "id": 2
+          },
+          {
+            "tarea": "Generar las credenciales de la cuenta de servicio",
+            "responsable": "Tomás Riquelme",
+            "fecha": "2026-11-09",
+            "hablante": "Tomás Riquelme",
+            "hora": "11:09",
+            "id": 3
+          },
+          {
+            "tarea": "Preparar y enviar el plan de pruebas del piloto junto con la herramienta de migración",
+            "responsable": "Felipe Soto",
+            "fecha": "2026-11-12",
+            "hablante": "Felipe Soto",
+            "hora": "11:13",
+            "id": 4
+          }
+        ],
+        "riesgos": [
+          {
+            "texto": "Los registros DNS dependen del equipo de redes (unos tres días hábiles) y bloquean el 30% restante de la configuración del entorno",
+            "hablante": "Andrea Valdés",
+            "hora": "11:01"
+          },
+          {
+            "texto": "Las credenciales de la cuenta de servicio deben ser generadas por el cliente y son necesarias para el avance",
+            "hablante": "Andrea Valdés",
+            "hora": "11:08"
+          }
+        ],
+        "sinResponsable": []
+      },
+      "tokens_entrada": 3308,
+      "tokens_salida": 821,
+      "duracion_ms": 5037,
+      "costo_usd": 0.010179,
+      "modelo_respuesta": "claude-sonnet-5-5",
+      "respaldo": false
+    },
+    {
+      "id": "R04",
+      "acta": {
+        "titulo": "Estado semanal - Proyecto Orión",
+        "fecha": "2026-11-10",
+        "asistentes": [
+          "Daniela Fuentes",
+          "Ricardo Paz",
+          "Tomás Riquelme",
+          "Josefina Lagos",
+          "Benjamín Ortiz"
+        ],
+        "temas": [
+          "Validación del conector",
+          "Aplicación de DNS",
+          "Aviso a usuarios y preguntas frecuentes",
+          "Propuesta de turnos y horas extra",
+          "Certificado del servidor de correo",
+          "Inicio del piloto"
+        ],
+        "decisiones": [
+          {
+            "texto": "Partir el piloto el lunes 16 de noviembre con un primer grupo de 20 usuarios",
+            "hablante": "Daniela Fuentes",
+            "hora": "09:47"
+          }
+        ],
+        "compromisos": [
+          {
+            "tarea": "Elaborar las preguntas frecuentes sobre las carpetas y publicarlas",
+            "responsable": "Josefina Lagos",
+            "fecha": "2026-11-13",
+            "hablante": "Josefina Lagos",
+            "hora": "09:37",
+            "id": 1
+          },
+          {
+            "tarea": "Pasar las respuestas técnicas para las preguntas frecuentes a Josefina Lagos",
+            "responsable": "Benjamín Ortiz",
+            "fecha": "2026-11-11",
+            "hablante": "Benjamín Ortiz",
+            "hora": "09:36",
+            "id": 2
+          },
+          {
+            "tarea": "Gestionar con recursos humanos la validación de las horas extra",
+            "responsable": "Daniela Fuentes",
+            "fecha": "2026-11-13",
+            "hablante": "Daniela Fuentes",
+            "hora": "09:40",
+            "id": 3
+          },
+          {
+            "tarea": "Solicitar la renovación del certificado del servidor de correo",
+            "responsable": "Tomás Riquelme",
+            "fecha": "2026-11-11",
+            "hablante": "Tomás Riquelme",
+            "hora": "09:44",
+            "id": 4
+          },
+          {
+            "tarea": "Enviar a Daniela Fuentes la lista de los 20 usuarios del piloto",
+            "responsable": "Ricardo Paz",
+            "fecha": "2026-11-12",
+            "hablante": "Ricardo Paz",
+            "hora": "09:47",
+            "id": 5
+          }
+        ],
+        "riesgos": [
+          {
+            "texto": "El certificado del servidor de correo actual vence el 30 de noviembre; si el corte se atrasa hay que renovarlo, y la renovación toma cerca de una semana",
+            "hablante": "Tomás Riquelme",
+            "hora": "09:42"
+          },
+          {
+            "texto": "Los usuarios tienen dudas sobre si se pierden las carpetas",
+            "hablante": "Josefina Lagos",
+            "hora": "09:34"
+          }
+        ],
+        "sinResponsable": []
+      },
+      "tokens_entrada": 3549,
+      "tokens_salida": 940,
+      "duracion_ms": 6364,
+      "costo_usd": 0.011851,
+      "modelo_respuesta": "claude-sonnet-5-5",
+      "respaldo": false
+    },
+    {
+      "id": "R05",
+      "acta": {
+        "titulo": "Revisión de riesgos - Proyecto Orión",
+        "fecha": "2026-11-12",
+        "asistentes": [
+          "Daniela Fuentes",
+          "Camila Rojas",
+          "Tomás Riquelme",
+          "Sofía Méndez"
+        ],
+        "temas": [
+          "Configuración de la propuesta de retención",
+          "Certificado solicitado",
+          "Cotización de almacenamiento y orden de compra",
+          "Riesgo de calendarios compartidos en el piloto",
+          "Prueba de calendarios con usuarios de gerencia",
+          "Actualización de la matriz de riesgos"
+        ],
+        "decisiones": [
+          {
+            "texto": "Se aprueba la propuesta de retención.",
+            "hablante": "Camila Rojas",
+            "hora": "16:01"
+          },
+          {
+            "texto": "El comité financiero aprobó la cotización de almacenamiento.",
+            "hablante": "Sofía Méndez",
+            "hora": "16:05"
+          },
+          {
+            "texto": "Se realizará una prueba específica de calendarios con cinco usuarios de gerencia.",
+            "hablante": "Daniela Fuentes",
+            "hora": "16:08"
+          }
+        ],
+        "compromisos": [
+          {
+            "tarea": "Configurar la propuesta de retención en el entorno nuevo",
+            "responsable": "Camila Rojas",
+            "fecha": "2026-11-16",
+            "hablante": "Camila Rojas",
+            "hora": "16:01",
+            "id": 1
+          },
+          {
+            "tarea": "Instalar el certificado cuando llegue",
+            "responsable": "Tomás Riquelme",
+            "fecha": "2026-11-19",
+            "hablante": "Tomás Riquelme",
+            "hora": "16:03",
+            "id": 2
+          },
+          {
+            "tarea": "Emitir la orden de compra del almacenamiento",
+            "responsable": "Sofía Méndez",
+            "fecha": "2026-11-13",
+            "hablante": "Sofía Méndez",
+            "hora": "16:05",
+            "id": 3
+          },
+          {
+            "tarea": "Coordinar la prueba de calendarios con cinco usuarios de gerencia",
+            "responsable": "Tomás Riquelme",
+            "fecha": "2026-11-17",
+            "hablante": "Tomás Riquelme",
+            "hora": "16:08",
+            "id": 4
+          },
+          {
+            "tarea": "Revisar los permisos de delegación de calendario antes de la prueba",
+            "responsable": "Camila Rojas",
+            "fecha": "2026-11-17",
+            "hablante": "Camila Rojas",
+            "hora": "16:09",
+            "id": 5
+          },
+          {
+            "tarea": "Actualizar la matriz de riesgos y compartirla",
+            "responsable": "Daniela Fuentes",
+            "fecha": "2026-11-13",
+            "hablante": "Daniela Fuentes",
+            "hora": "16:10",
+            "id": 6
+          }
+        ],
+        "riesgos": [
+          {
+            "texto": "Si el piloto muestra problemas con los calendarios compartidos, no se puede seguir con la ola 1.",
+            "hablante": "Daniela Fuentes",
+            "hora": "16:06"
+          }
+        ],
+        "sinResponsable": []
+      },
+      "tokens_entrada": 3335,
+      "tokens_salida": 1007,
+      "duracion_ms": 5291,
+      "costo_usd": 0.012093,
+      "modelo_respuesta": "claude-sonnet-5-5",
+      "respaldo": false
+    },
+    {
+      "id": "R06",
+      "acta": {
+        "titulo": "Planificación de olas - Proyecto Orión",
+        "fecha": "2026-11-16",
+        "asistentes": [
+          "Daniela Fuentes",
+          "Ricardo Paz",
+          "Josefina Lagos",
+          "Benjamín Ortiz"
+        ],
+        "temas": [
+          "Planificación de las olas del proyecto",
+          "Calendario detallado de olas",
+          "Avisos de la ola 1",
+          "Capacitación de agentes de soporte",
+          "Aprobación del paso entre olas",
+          "Encuesta de satisfacción posterior a cada ola",
+          "Listado de usuarios de la ola 1"
+        ],
+        "decisiones": [
+          {
+            "texto": "Se acuerdan tres olas en este orden: administración, ventas y operaciones.",
+            "hablante": "Daniela Fuentes",
+            "hora": "12:02"
+          },
+          {
+            "texto": "El comité de cambios aprueba cada paso de una ola a la siguiente.",
+            "hablante": "Daniela Fuentes",
+            "hora": "12:08"
+          },
+          {
+            "texto": "Se hará una encuesta de satisfacción después de cada ola.",
+            "hablante": "Daniela Fuentes",
+            "hora": "12:10"
+          }
+        ],
+        "compromisos": [
+          {
+            "tarea": "Armar el calendario detallado de las olas",
+            "responsable": "Ricardo Paz",
+            "fecha": "2026-11-23",
+            "hablante": "Ricardo Paz",
+            "hora": "12:02",
+            "id": 1
+          },
+          {
+            "tarea": "Enviar los avisos de la ola 1",
+            "responsable": "Josefina Lagos",
+            "fecha": "2026-11-30",
+            "hablante": "Josefina Lagos",
+            "hora": "12:04",
+            "id": 2
+          },
+          {
+            "tarea": "Realizar la capacitación de los agentes de soporte antes de la ola 1",
+            "responsable": "Benjamín Ortiz",
+            "fecha": "2026-12-04",
+            "hablante": "Benjamín Ortiz",
+            "hora": "12:06",
+            "id": 3
+          },
+          {
+            "tarea": "Agregar al acta de constitución que el comité de cambios aprueba cada paso de ola",
+            "responsable": "Daniela Fuentes",
+            "fecha": "2026-11-18",
+            "hablante": "Daniela Fuentes",
+            "hora": "12:08",
+            "id": 4
+          },
+          {
+            "tarea": "Preparar la encuesta de satisfacción",
+            "responsable": "Josefina Lagos",
+            "fecha": "2026-12-15",
+            "hablante": "Daniela Fuentes",
+            "hora": "12:10",
+            "id": 5
+          },
+          {
+            "tarea": "Pasar a Benjamín Ortiz el listado de usuarios de la ola 1 junto con el calendario",
+            "responsable": "Ricardo Paz",
+            "fecha": "2026-11-23",
+            "hablante": "Ricardo Paz",
+            "hora": "12:12",
+            "id": 6
+          }
+        ],
+        "riesgos": [],
+        "sinResponsable": []
+      },
+      "tokens_entrada": 3326,
+      "tokens_salida": 975,
+      "duracion_ms": 5415,
+      "costo_usd": 0.011755,
+      "modelo_respuesta": "claude-sonnet-5-5",
+      "respaldo": false
+    },
+    {
+      "id": "R07",
+      "acta": {
+        "titulo": "Coordinación - Proyecto Orión",
+        "fecha": "2026-11-18",
+        "asistentes": [
+          "Daniela Fuentes",
+          "Carla Núñez",
+          "Tomás Riquelme",
+          "Camila Rojas"
+        ],
+        "temas": [
+          "Incorporación de Carla Núñez al proyecto",
+          "Procedimiento de rollback",
+          "Prueba de calendarios y permisos de delegación",
+          "Ajuste del script de migración para la ola 1",
+          "Auditoría de permisos",
+          "Toma de notas en reuniones"
+        ],
+        "decisiones": [
+          {
+            "texto": "Carla Núñez asume la documentación del procedimiento de rollback en lugar de Tomás Riquelme.",
+            "hablante": "Daniela Fuentes",
+            "hora": "14:03"
+          },
+          {
+            "texto": "El ajuste del script de migración lo hará el proveedor NubeSur, que lo mantiene.",
+            "hablante": "Daniela Fuentes",
+            "hora": "14:08"
+          },
+          {
+            "texto": "La auditoría de permisos completa se posterga para después de la ola 1.",
+            "hablante": "Daniela Fuentes",
+            "hora": "14:11"
+          }
+        ],
+        "compromisos": [
+          {
+            "tarea": "Documentar el procedimiento de rollback",
+            "responsable": "Carla Núñez",
+            "fecha": "2026-11-24",
+            "hablante": "Carla Núñez",
+            "hora": "14:03",
+            "id": 1
+          },
+          {
+            "tarea": "Agendar una sesión para explicar el entorno a Carla",
+            "responsable": "Tomás Riquelme",
+            "fecha": "2026-11-19",
+            "hablante": "Tomás Riquelme",
+            "hora": "14:04",
+            "id": 2
+          },
+          {
+            "tarea": "Pedir a NubeSur el ajuste del script de migración para incluir los permisos de delegación",
+            "responsable": "Daniela Fuentes",
+            "fecha": "2026-11-18",
+            "hablante": "Daniela Fuentes",
+            "hora": "14:08",
+            "id": 3
+          },
+          {
+            "tarea": "Llevar las notas de las reuniones",
+            "responsable": "Carla Núñez",
+            "fecha": "2026-11-23",
+            "hablante": "Daniela Fuentes",
+            "hora": "14:12",
+            "id": 4
+          }
+        ],
+        "riesgos": [
+          {
+            "texto": "Dos gerentes perdieron los permisos de delegación en la prueba de calendarios; si no se incluye en el script de migración, puede repetirse en la ola 1.",
+            "hablante": "Camila Rojas",
+            "hora": "14:06"
+          }
+        ],
+        "sinResponsable": []
+      },
+      "tokens_entrada": 3340,
+      "tokens_salida": 889,
+      "duracion_ms": 5540,
+      "costo_usd": 0.010923,
+      "modelo_respuesta": "claude-sonnet-5-5",
+      "respaldo": false
+    }
+  ],
+  "totales": {
+    "reuniones": 7,
+    "errores": 0,
+    "tokens_entrada": 23671,
+    "tokens_salida": 6366,
+    "costo_usd": 0.084343
+  }
+}

@@ -1,0 +1,19 @@
+Reunión: Retrospectiva del piloto - Proyecto Orión
+Fecha: 2026-11-24
+
+[17:00] Daniela Fuentes: Hagamos la retro del piloto. ¿Qué funcionó bien?
+[17:01] Benjamín Ortiz: La mesa de ayuda respondió rápido; tuvimos solo 12 tickets en total.
+[17:02] Josefina Lagos: Los usuarios agradecieron el aviso anticipado. Creo que deberíamos repetir ese formato.
+[17:03] Ricardo Paz: El conector funcionó bien, aunque el primer día estuvo lento en la mañana.
+[17:04] Daniela Fuentes: ¿Y qué no funcionó?
+[17:05] Camila Rojas: Lo de los permisos de delegación. Fue un susto.
+[17:06] Tomás Riquelme: Sería bueno tener monitoreo de la sincronización durante el corte.
+[17:07] Daniela Fuentes: Estoy de acuerdo, pero eso lo evaluamos para la ola 2; para la 1 no alcanzamos.
+[17:08] Josefina Lagos: Alguien debería hacer un video corto de cómo configurar el correo en el celular. Muchos tickets fueron por eso.
+[17:09] Benjamín Ortiz: Puedo grabarlo yo, tengo el guion de soporte. Lo grabo el jueves.
+[17:10] Daniela Fuentes: Genial.
+[17:11] Ricardo Paz: Sobre la lentitud, creo que fue por la sincronización inicial; no debería repetirse.
+[17:12] Daniela Fuentes: Igual dejémoslo como lección aprendida. Yo consolido las lecciones aprendidas en el documento del proyecto antes del viernes.
+[17:13] Camila Rojas: Me gustaría que en algún momento revisemos la política de contraseñas también.
+[17:13] Daniela Fuentes: Anotado, pero eso está fuera del alcance de este proyecto.
+[17:14] Daniela Fuentes: Gracias, buena retro.

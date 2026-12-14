@@ -1,0 +1,19 @@
+Reunión: Planificación de olas - Proyecto Orión
+Fecha: 2026-11-16
+
+[12:00] Daniela Fuentes: Hoy partió el piloto, así que aprovechemos de planificar las olas.
+[12:01] Ricardo Paz: Propongo tres olas: administración, ventas y operaciones, en ese orden.
+[12:02] Daniela Fuentes: Acordamos tres olas en ese orden. Ricardo, ¿armas el calendario detallado?
+[12:02] Ricardo Paz: Sí, lo tengo la semana del 23.
+[12:04] Josefina Lagos: Para cada ola tengo que mandar un aviso con una semana de anticipación. Los avisos de la ola 1 los mando a fin de mes.
+[12:05] Daniela Fuentes: La ola 1 parte el 7 de diciembre, así que fin de mes calza.
+[12:06] Benjamín Ortiz: Soporte necesita capacitar a los agentes antes de la ola 1. Hago la capacitación antes del 4 de diciembre.
+[12:07] Daniela Fuentes: Bien. También tenemos que definir quién aprueba el paso de una ola a la siguiente.
+[12:08] Ricardo Paz: Debería ser el comité de cambios.
+[12:08] Daniela Fuentes: Ok, se decide que el comité de cambios aprueba cada paso de ola. Yo lo agrego al acta de constitución dentro de los próximos dos días.
+[12:10] Josefina Lagos: ¿Hacemos una encuesta de satisfacción después de cada ola?
+[12:10] Daniela Fuentes: Sí. Josefina, prepara la encuesta para la primera quincena de diciembre.
+[12:11] Josefina Lagos: Dale.
+[12:12] Benjamín Ortiz: Último: necesito el listado de usuarios de la ola 1 para cargar los tickets.
+[12:12] Ricardo Paz: Te lo paso junto con el calendario.
+[12:13] Daniela Fuentes: Listo, gracias.

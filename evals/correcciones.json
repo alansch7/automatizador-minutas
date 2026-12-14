@@ -1,0 +1,25 @@
+{
+  "_instrucciones": "Correcciones manuales al emparejamiento del juez. Tienen prioridad sobre él. Formato: { \"<nombre del resultado sin .json>\": { \"<reunión>\": { \"c<n>\": \"<id de referencia>\" o null } } }. c<n> es el n-ésimo compromiso extraído (ver el CSV de emparejamientos).",
+  "_ejemplo": {
+    "v1-ia-claude-haiku-5-5-desarrollo": {
+      "R01": {
+        "c3": "R01-03",
+        "c6": null
+      }
+    }
+  },
+  "v1-ia-claude-sonnet-5-5-desarrollo": {
+    "R03": {
+      "c4": "R03-05"
+    },
+    "R05": {
+      "c1": "R05-01"
+    }
+  },
+  "_notas": {
+    "v1-ia-claude-sonnet-5-5-desarrollo": {
+      "R03.c4": "El juez lo marcó como fusión, pero la herramienta ya está en c2; el plan de pruebas se envía junto con ella (R03-05).",
+      "R05.c1": "'Propuesta' vs 'política' de retención: misma tarea, mismo responsable y fecha."
+    }
+  }
+}

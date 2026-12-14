@@ -1,0 +1,83 @@
+{
+  "modelo_juez": "claude-haiku-5-5",
+  "reuniones": {
+    "R08": {
+      "extraidos": [
+        "Ajustar el plan de capacitación con las sesiones acordadas y enviarlo",
+        "Pasar a Isidora Castro un archivo con clientes ficticios",
+        "Habilitar el ambiente de pruebas con datos de ejemplo",
+        "Identificar y confirmar dos o tres vendedores que sirvan de embajadores",
+        "Preparar un manual rápido de una página por área antes de la primera sesión",
+        "Agendar las sesiones en los calendarios una vez que llegue el plan"
+      ],
+      "mapa": {
+        "c1": {
+          "ref": "R08-01",
+          "motivo": "Misma acción: ajustar y enviar el plan de capacitación."
+        },
+        "c2": {
+          "ref": "R08-02",
+          "motivo": "Misma acción: pasar a Isidora un archivo con clientes ficticios."
+        },
+        "c3": {
+          "ref": "R08-03",
+          "motivo": "Misma acción: habilitar el ambiente de pruebas con datos de ejemplo."
+        },
+        "c4": {
+          "ref": "R08-04",
+          "motivo": "Misma acción: confirmar los vendedores embajadores (identificar y confirmar dos o tres)."
+        },
+        "c5": {
+          "ref": "R08-05",
+          "motivo": "Misma acción: preparar el manual rápido de una página por área; el plazo antes de la primera sesión no altera la acción."
+        },
+        "c6": {
+          "ref": "R08-06",
+          "motivo": "Misma acción: agendar las sesiones de capacitación en los calendarios; la condición de esperar el plan es solo temporal."
+        }
+      }
+    },
+    "R09": {
+      "extraidos": [
+        "Grabar el video corto de cómo configurar el correo en el celular",
+        "Consolidar las lecciones aprendidas en el documento del proyecto"
+      ],
+      "mapa": {
+        "c1": {
+          "ref": "R09-01",
+          "motivo": "Ambos describen grabar un video sobre cómo configurar el correo en el celular; solo cambia la redacción."
+        },
+        "c2": {
+          "ref": "R09-02",
+          "motivo": "Ambos describen consolidar las lecciones aprendidas en el documento del proyecto."
+        }
+      }
+    },
+    "R10": {
+      "extraidos": [
+        "Pedir a los embajadores que prueben el ambiente de pruebas y informar a Martina Silva cómo les fue",
+        "Confirmar con su jefatura que la mesa de ayuda de TI dé de alta a los usuarios nuevos",
+        "Enviar el manual rápido",
+        "Pedir a gerencia general que envíe el correo de anuncio del CRM a toda la empresa"
+      ],
+      "mapa": {
+        "c1": {
+          "ref": "R10-01",
+          "motivo": "Coincide con R10-01 (pedir a los embajadores que prueben el ambiente). También incluye informar a Martina, que corresponde a R10-02; el extraído combina dos acciones y solo se puede asignar a una referencia."
+        },
+        "c2": {
+          "ref": "R10-03",
+          "motivo": "Misma acción: confirmar con su jefatura que la mesa de ayuda de TI da de alta a los usuarios nuevos."
+        },
+        "c3": {
+          "ref": "R10-04",
+          "motivo": "Misma acción: enviar el manual rápido."
+        },
+        "c4": {
+          "ref": "R10-05",
+          "motivo": "Misma acción: pedir a gerencia general que envíe el correo de anuncio del CRM; la mención a toda la empresa solo cambia el destinatario."
+        }
+      }
+    }
+  }
+}
